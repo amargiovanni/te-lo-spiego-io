@@ -1,0 +1,168 @@
+@ foto | 📷 | Foto e video
+# Come fare una bella foto
+? scattare, fotografia, mossa, sfocata
+[tutti]
+- Apri la Fotocamera.
+- Pulisci la lente sul retro con un panno morbido.
+- Tieni il telefono con due mani.
+- Tocca sullo schermo quello che vuoi a fuoco.
+- Tocca il cerchio grande e resta fermo un secondo.
+# Come fare un selfie
+? foto a me stesso, fotocamera davanti, autoscatto
+[tutti]
+- Apri la Fotocamera.
+- Tocca il disegno con le frecce che girano.
+- Allunga il braccio e guarda il puntino della lente in alto.
+- Tocca il cerchio per scattare.
+# Come fare la foto con l'autoscatto
+? timer foto, foto di gruppo, ci sono anch'io
+[tutti]
+- Appoggia il telefono in un punto stabile.
+- Apri la Fotocamera e cerca il disegno del cronometro (può stare sotto una freccetta o nelle opzioni).
+- Scegli 10 secondi.
+- Tocca il cerchio e mettiti in posa.
+# Come girare un video
+? filmare, registrare filmato, recita
+[tutti]
+- Apri la Fotocamera.
+- Scorri su Video.
+- Tocca il cerchio rosso per cominciare.
+- Toccalo di nuovo per fermare.
+! Di solito il video di traverso, a telefono coricato, si vede meglio in televisione.
+# Come accendere o spegnere il flash
+? lampo, foto al buio
+[tutti]
+- Apri la Fotocamera.
+- Tocca il disegno del fulmine in alto.
+- Scegli Acceso, Spento o Automatico.
+# Come ritrovare le foto
+? dove sono le foto, galleria, album
+[iPhone]
+- Apri l'app Foto (il fiore colorato).
+- Le più nuove sono in fondo alla raccolta.
+- Tocca una foto per vederla grande.
+[Android]
+- Apri Galleria, oppure Foto.
+- Le più nuove sono in cima.
+- Tocca una foto per vederla grande.
+# Come cercare una foto vecchia
+? trovare per data, per luogo, fotografia del mare
+[tutti]
+- Apri l'app delle foto.
+- Tocca Cerca o la lente.
+- Scrivi una parola: mare, cane, Natale, o il nome di un posto.
+- Scorri i risultati.
+# Come cancellare una foto
+? eliminare, cestino, foto brutte
+[tutti]
+- Apri la foto.
+- Tocca il cestino.
+- Conferma.
+! Resta nel cestino per un po' di tempo, di solito 30 giorni.
+# Come recuperare una foto cancellata
+? ripristinare, ho buttato per sbaglio
+[iPhone]
+- Apri Foto e scendi fino a Eliminati di recente.
+- Sblocca con viso o codice.
+- Tocca la foto, poi Recupera.
+[Android]
+- Apri l'app delle foto e cerca Cestino (nei menu o in Raccolta).
+- Tocca la foto.
+- Tocca Ripristina.
+# Come cancellare tante foto insieme
+? selezionare più foto, fare pulizia
+[tutti]
+- Apri l'app delle foto.
+- Tocca Seleziona, oppure tieni il dito su una foto.
+- Tocca tutte quelle da buttare.
+- Tocca il cestino e conferma.
+# Come raddrizzare o girare una foto
+? storta, sottosopra, ruotare
+[tutti]
+- Apri la foto e tocca Modifica o la matita.
+- Tocca Ritaglia.
+- Tocca il disegno del quadrato con la freccia che gira.
+- Salva.
+# Come tagliare una foto
+? ritagliare, togliere i bordi
+[tutti]
+- Apri la foto e tocca Modifica o la matita.
+- Tocca Ritaglia.
+- Trascina gli angoli attorno a quello che vuoi tenere.
+- Tocca Fine o Salva.
+# Come schiarire una foto scura
+? foto buia, migliorare, luce
+[tutti]
+- Apri la foto e tocca Modifica o la matita.
+- Tocca la bacchetta magica, se c'è, oppure Luminosità.
+- Salva se ti piace.
+# Come scrivere o disegnare sopra una foto
+? auguri sulla foto, cerchiare
+[tutti]
+- Apri la foto e tocca Modifica.
+- Tocca Markup, Disegno o il pennarello.
+- Scrivi o disegna col dito. {niente}
+- Salva.
+# Come segnare le foto preferite
+? cuore, foto più belle, raccolta
+[tutti]
+- Apri la foto.
+- Tocca il cuore o la stella.
+- Le ritrovi nell'album Preferiti.
+# Come creare un album di foto
+? raccogliere, cartella vacanze
+[tutti]
+- Apri l'app delle foto e vai agli Album (o Raccolte).
+- Tocca il segno più e scrivi il nome.
+- Scegli le foto.
+- Conferma.
+# Come mettere una foto come sfondo del telefono
+? immagine di sfondo, nipoti sullo schermo
+[tutti]
+- Apri la foto.
+- Tocca condivisione o i tre puntini.
+- Tocca Usa come sfondo (o Imposta come).
+- Conferma.
+# Come salvare le foto per non perderle
+? copia di sicurezza, backup foto, telefono rotto
+[iPhone]
+- Apri Impostazioni e tocca il tuo nome.
+- Tocca iCloud, poi Foto.
+- Accendi la sincronizzazione.
+[Android]
+- Apri l'app Google Foto.
+- Tocca la tua immagine in alto a destra.
+- Accendi il Backup.
+! Lo spazio gratuito è limitato. Se si riempie fatti aiutare prima di pagare un abbonamento.
+# Come portare le foto sul computer
+? trasferire, cavo, scaricare foto sul pc
+[tutti]
+- Collega il telefono al computer con il cavo.
+- Sul telefono tocca Autorizza o Trasferimento file.
+- Sul computer Windows apri Foto o Esplora file e scegli il telefono.
+- Copia le foto in una cartella.
+# Come stampare le foto del telefono
+? sviluppare, fotografo, foto su carta
+[tutti]
+- Scegli le foto che vuoi stampare e segnale come preferite.
+- Vai da un fotografo con il telefono carico.
+- Chiedi di stamparle: di solito le passano con un codice o senza fili.
+# Come leggere un codice QR
+? quadratino, menu al ristorante, inquadrare
+[tutti]
+- Apri la Fotocamera.
+- Inquadra il quadrato con i puntini.
+- Tocca la scritta gialla o il riquadro che compare.
+! Se il QR è incollato sopra un altro, o su una multa lasciata sul parabrezza, non usarlo.
+# Come togliere il suono a un video prima di mandarlo
+? video muto, audio
+[tutti]
+- Apri il video e tocca Modifica.
+- Tocca il disegno dell'altoparlante.
+- Salva e poi invialo.
+# Come accorciare un video
+? tagliare filmato, troppo lungo
+[tutti]
+- Apri il video e tocca Modifica.
+- Trascina le due maniglie all'inizio e alla fine.
+- Salva come nuovo video.

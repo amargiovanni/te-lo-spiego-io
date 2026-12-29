@@ -1,0 +1,164 @@
+@ internet | 🌐 | Internet e Wi-Fi
+# Come collegarsi al Wi-Fi
+? wifi, rete di casa, password wifi, connessione
+[iPhone]
+- Apri Impostazioni e tocca Wi-Fi.
+- Accendi il Wi-Fi.
+- Tocca il nome della tua rete.
+- Scrivi la password: spesso è su un'etichetta sotto il modem.
+[Android]
+- Apri Impostazioni, poi Connessioni o Rete e Internet.
+- Tocca Wi-Fi e accendilo.
+- Tocca il nome della tua rete.
+- Scrivi la password: spesso è su un'etichetta sotto il modem.
+! Maiuscole e minuscole contano.
+# Cosa fare se internet non funziona
+? non si collega, non carica, modem, linea assente
+[tutti]
+- Controlla che il modem abbia le lucine accese.
+- Stacca la spina del modem, aspetta un minuto e riattaccala.
+- Aspetta cinque minuti.
+- Riavvia anche il telefono o il computer.
+- Se non va, chiama l'assistenza del tuo operatore.
+# Come accendere o spegnere i dati mobili
+? giga, internet fuori casa, 4G, 5G
+[iPhone]
+- Apri Impostazioni e tocca Cellulare.
+- Accendi o spegni Dati cellulare.
+[Android]
+- Scorri il dito dall'alto verso il basso due volte.
+- Tocca Dati mobili.
+# Come accendere o spegnere il modo aereo
+? modalità aereo, in volo, non prende niente
+[tutti]
+- Apri il pannello rapido (su iPhone dall'angolo in alto a destra, su Android dall'alto).
+- Tocca il disegno dell'aeroplano.
+- Toccalo di nuovo per tornare normale.
+! Con il modo aereo acceso nessuno ti può chiamare.
+# Come attivare il Bluetooth
+? auricolari, cuffie senza fili, auto, cassa
+[tutti]
+- Accendi l'apparecchio da collegare e tienilo vicino.
+- Sul telefono apri Impostazioni, Bluetooth, e accendilo.
+- Tocca il nome dell'apparecchio quando compare.
+- Aspetta la scritta Collegato.
+# Come cercare qualcosa su internet
+? google, navigare, ricerca
+[tutti]
+- Apri Safari o Chrome.
+- Tocca la barra in alto o in basso dove si scrive.
+- Scrivi cosa cerchi, per esempio orario farmacia e il tuo paese.
+- Tocca Cerca, poi il risultato che ti serve.
+! I primi risultati con scritto Sponsorizzato sono pubblicità.
+# Come riconoscere la pubblicità tra i risultati
+? annunci, sponsorizzato, sito falso
+[tutti]
+- Cerca la scritta Sponsorizzato sopra il risultato.
+- Scorri più in basso per trovare il sito vero.
+- Controlla bene l'indirizzo, lettera per lettera.
+# Come ingrandire un sito internet
+? scritte piccole nel sito, zoom pagina
+[tutti]
+- Appoggia due dita sullo schermo e allontanale.
+- Su iPhone puoi toccare il pulsante vicino all'indirizzo e scegliere A più grande.
+- Su Chrome per Android tocca i tre puntini e cerca Zoom o Dimensione testo.
+# Come chiudere le finestre di pubblicità
+? popup, avviso che non va via, crocetta
+[tutti]
+- Cerca la piccola X in un angolo e toccala.
+- Se non va, chiudi la scheda del browser.
+- Non toccare i pulsanti dentro la pubblicità.
+! Un sito che dice che hai un virus o hai vinto un premio mente sempre.
+# Cosa fare con la richiesta dei cookie
+? accetta, rifiuta, banner biscotti
+[tutti]
+- Quando compare il riquadro cerca Rifiuta o Continua senza accettare.
+- Se non c'è, cerca Personalizza e conferma solo i necessari.
+- La pagina funziona lo stesso.
+# Come salvare un sito per ritrovarlo
+? preferiti, segnalibro
+[iPhone]
+- Apri il sito in Safari.
+- Tocca il pulsante di condivisione.
+- Tocca Aggiungi ai preferiti.
+[Android]
+- Apri il sito in Chrome.
+- Tocca i tre puntini.
+- Tocca la stella.
+# Come mettere un sito tra le app del telefono
+? icona sul telefono, aggiungi a home, questo sito sempre a portata
+[iPhone]
+- Apri il sito in Safari.
+- Tocca il pulsante di condivisione.
+- Tocca Aggiungi alla schermata Home, poi Aggiungi.
+[Android]
+- Apri il sito in Chrome.
+- Tocca i tre puntini.
+- Tocca Aggiungi a schermata Home.
+# Come tornare alla pagina di prima
+? indietro nel sito, mi sono perso
+[tutti]
+- Tocca la freccia che punta a sinistra.
+- Su Android puoi usare anche il tasto indietro del telefono.
+- Oppure scorri dal bordo sinistro verso destra.
+# Come chiudere le schede aperte
+? tante pagine aperte, finestre
+[tutti]
+- Nel browser tocca il disegno dei due quadrati (o il numero in un quadratino).
+- Tocca la X sulle pagine da chiudere.
+- Tocca Fine o una pagina per tornare.
+# Come cancellare la cronologia
+? siti visitati, pulire navigazione
+[iPhone]
+- Apri Impostazioni, App, Safari (o solo Safari).
+- Tocca Cancella dati siti web e cronologia.
+- Conferma.
+[Android]
+- Apri Chrome e tocca i tre puntini.
+- Tocca Cronologia.
+- Tocca Elimina dati di navigazione e conferma.
+# Come scaricare un documento da un sito
+? pdf, modulo, download
+[tutti]
+- Tocca Scarica o il nome del documento.
+- Aspetta la fine.
+- Su iPhone lo trovi nell'app File, cartella Download. Su Android in File o Download.
+# Come usare il telefono per dare internet al computer
+? hotspot, router personale
+[iPhone]
+- Apri Impostazioni, Hotspot personale.
+- Accendi Consenti agli altri di accedere.
+- Sul computer scegli la rete col nome del telefono e scrivi la password mostrata.
+[Android]
+- Apri Impostazioni e cerca Hotspot.
+- Accendilo.
+- Sul computer scegli quella rete e scrivi la password mostrata.
+! Consuma i giga. Spegnilo quando hai finito.
+# Come sapere se sto usando il Wi-Fi o i giga
+? consumo, simbolo in alto
+[tutti]
+- Guarda in alto sullo schermo.
+- Il ventaglio di archi significa Wi-Fi.
+- Le scritte 4G o 5G significano che usi i giga dell'offerta.
+# Come controllare quanti giga consumo
+? traffico dati, finiscono i giga
+[iPhone]
+- Apri Impostazioni, Cellulare.
+- Guarda quanto consuma ogni app.
+[Android]
+- Apri Impostazioni, Connessioni o Rete.
+- Tocca Utilizzo dati.
+# Come usare il Wi-Fi di un bar o di un albergo
+? rete pubblica, wifi gratis
+[tutti]
+- Chiedi al personale il nome esatto della rete e la password.
+- Collegati dalle impostazioni Wi-Fi.
+- Se si apre una pagina, leggi e accetta.
+! Sulle reti pubbliche non entrare in banca: usa i tuoi dati mobili.
+# Come chiedere un aiuto all'intelligenza artificiale
+? chatgpt, gemini, claude, assistente che risponde
+[tutti]
+- Scarica dallo store l'app ufficiale dell'assistente che preferisci.
+- Scrivi o detta la domanda con parole tue.
+- Leggi la risposta e controlla le cose importanti con un'altra fonte.
+! Non scriverci password, codici, dati della banca o referti con il tuo nome.

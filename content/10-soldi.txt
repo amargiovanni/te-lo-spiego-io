@@ -1,0 +1,136 @@
+@ soldi | 💶 | Soldi, bollette e acquisti
+# Come controllare il saldo del conto
+? quanti soldi ho, app della banca, estratto conto
+[tutti]
+- Apri l'app della tua banca, quella scaricata dallo store ufficiale.
+- Entra con codice o impronta.
+- Il saldo è di solito nella prima pagina.
+- Esci quando hai finito.
+! In alternativa usa il bancomat o lo sportello.
+# Come fare un bonifico dal telefono
+? mandare soldi, IBAN, pagare
+[tutti]
+- Apri l'app della banca.
+- Tocca Bonifico o Paga.
+- Scrivi nome del destinatario, IBAN, importo e causale.
+- Rileggi l'IBAN lettera per lettera.
+- Conferma con il codice.
+! Il bonifico istantaneo non si può annullare. Non farlo mai perché qualcuno ti mette fretta.
+# Come prelevare al bancomat in sicurezza
+? sportello automatico, contanti, PIN
+[tutti]
+- Controlla che la fessura non abbia pezzi strani.
+- Inserisci la carta e copri la tastiera con la mano mentre scrivi il PIN.
+- Scegli Prelievo e l'importo.
+- Ritira carta, soldi e ricevuta e mettili via subito.
+! Non farti aiutare da sconosciuti.
+# Come pagare con la carta senza inserire il PIN
+? contactless, appoggiare la carta
+[tutti]
+- Cerca sulla carta il simbolo con le onde.
+- Quando il negoziante è pronto, avvicina la carta al lettore.
+- Aspetta il segnale.
+- Per importi alti ti chiede il PIN.
+# Come pagare con il telefono
+? apple pay, google wallet, portafoglio
+[iPhone]
+- Apri l'app Wallet e tocca il segno più per aggiungere la carta.
+- Per pagare premi due volte il tasto laterale, guarda il telefono e avvicinalo al lettore.
+[Android]
+- Apri Google Wallet e tocca Aggiungi.
+- Per pagare sblocca il telefono e avvicinalo al lettore.
+# Come pagare una bolletta
+? luce, gas, acqua, bollettino
+[tutti]
+- Guarda la scadenza e l'importo.
+- Puoi pagare alle Poste, dal tabaccaio o in banca.
+- Con l'app della banca inquadra il codice sul bollettino.
+- Conserva la ricevuta.
+! Con l'addebito sul conto non rischi di dimenticare.
+# Come leggere la bolletta della luce o del gas
+? consumi, quanto costa, voci
+[tutti]
+- In prima pagina trovi totale e scadenza.
+- Cerca il consumo del periodo (kWh per la luce, metri cubi per il gas).
+- Guarda se i consumi sono letti o stimati.
+- Cerca il numero del servizio clienti.
+# Cosa fare se una bolletta è troppo alta
+? reclamo, errore, conguaglio
+[tutti]
+- Confronta il consumo scritto con il numero del contatore.
+- Chiama il servizio clienti e chiedi spiegazioni.
+- Se serve, fai un reclamo scritto.
+- Chiedi di pagare a rate se l'importo è pesante.
+# Come comunicare la lettura del contatore
+? autolettura, numeri del contatore
+[tutti]
+- Guarda in bolletta quando si può comunicare.
+- Scrivi i numeri del contatore, di solito senza quelli dopo la virgola.
+- Chiama il numero verde dell'autolettura o usa il sito.
+# Come fare la spesa online
+? supermercato a domicilio, consegna
+[tutti]
+- Apri il sito o l'app del tuo supermercato.
+- Scrivi il tuo indirizzo e controlla se consegnano.
+- Aggiungi i prodotti al carrello.
+- Scegli l'orario di consegna.
+- Controlla il totale e paga.
+# Come comprare su Amazon
+? ordinare su internet, pacco a casa
+[tutti]
+- Apri l'app Amazon ed entra.
+- Cerca il prodotto e controlla chi vende e spedisce.
+- Tocca Aggiungi al carrello, poi il carrello.
+- Controlla indirizzo, prezzo e che non ci sia un abbonamento aggiunto.
+- Conferma l'ordine.
+# Come restituire un acquisto fatto online
+? reso, rimborso, diritto di ripensamento
+[tutti]
+- Hai di norma 14 giorni dalla consegna per ripensarci.
+- Entra nei tuoi ordini e tocca Restituisci.
+- Stampa o mostra l'etichetta.
+- Porta il pacco dove indicato e conserva la ricevuta.
+# Come controllare dov'è il mio pacco
+? tracciare spedizione, corriere
+[tutti]
+- Apri l'app o il sito dove hai comprato.
+- Entra nei tuoi ordini.
+- Tocca Traccia.
+! Non usare link arrivati per SMS.
+# Come usare la carta per comprare online senza rischi
+? carta prepagata, sicurezza acquisti
+[tutti]
+- Usa una prepagata con dentro pochi soldi.
+- Compra solo su siti che conosci.
+- Non far salvare la carta se non serve.
+- Controlla spesso i movimenti.
+# Come disdire un abbonamento che non voglio
+? addebito mensile, rinnovo automatico
+[iPhone]
+- Apri Impostazioni, tocca il tuo nome, poi Abbonamenti.
+- Tocca quello da togliere e Annulla abbonamento.
+[Android]
+- Apri Play Store, tocca la tua immagine, Pagamenti e abbonamenti.
+- Tocca Abbonamenti, scegli e Annulla.
+[tutti]
+- Se non è lì, entra nel sito dell'azienda o chiama la banca.
+# Come togliere un servizio a pagamento sul cellulare
+? credito che sparisce, abbonamento sms, VAS
+[tutti]
+- Chiama il servizio clienti del tuo operatore.
+- Chiedi di disattivare il servizio e di rimborsarti.
+- Chiedi anche di bloccare tutti i servizi a pagamento in futuro.
+# Come ricevere la pensione sul conto
+? cambiare accredito pensione, contanti
+[tutti]
+- Fatti dare dalla banca o dalle Poste il tuo IBAN.
+- Vai all'INPS o a un patronato con documento e IBAN.
+- Il conto deve essere intestato anche a te.
+- Controlla il primo accredito.
+# Come ottenere il bonus sociale per le bollette
+? sconto luce gas acqua, ISEE basso
+[tutti]
+- Fai l'ISEE al CAF.
+- Se sei sotto la soglia, lo sconto arriva da solo in bolletta.
+- Controlla le bollette dei mesi seguenti.
+- Se non compare, chiedi al CAF.

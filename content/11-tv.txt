@@ -1,0 +1,117 @@
+@ tv | 📺 | La televisione
+# La televisione non si accende
+? tv spenta, schermo nero, telecomando non va
+[tutti]
+- Controlla che la spina sia attaccata e la ciabatta accesa.
+- Cambia le pile del telecomando.
+- Prova il tasto sul televisore.
+- Stacca la spina per un minuto e riprova.
+# Come cambiare le pile del telecomando
+? batterie telecomando
+[tutti]
+- Gira il telecomando e apri lo sportellino.
+- Guarda come sono messe le pile.
+- Metti due pile nuove uguali, rispettando più e meno.
+- Richiudi.
+! Le pile vecchie vanno nel contenitore apposito, non nel secco.
+# La TV dice Nessun segnale
+? manca il segnale, ingresso sbagliato, HDMI, sorgente
+[tutti]
+- Premi il tasto Source o Input (a volte una freccia in un quadrato).
+- Scegli TV o Antenna per i canali normali.
+- Se guardi un decoder, scegli l'HDMI giusto.
+- Controlla che il cavo dell'antenna sia ben infilato.
+# Come risintonizzare i canali
+? canali spariti, sintonizzazione automatica, digitale terrestre
+[tutti]
+- Premi Menu o Home sul telecomando.
+- Cerca Canali o Sintonizzazione.
+- Scegli Sintonizzazione automatica, poi Antenna o Digitale terrestre.
+- Aspetta senza spegnere.
+! Se dopo mancano ancora canali, può servire un antennista.
+# Come mettere i sottotitoli
+? non capisco le parole, scritte in basso, sordità
+[tutti]
+- Premi il tasto Sub o Sottotitoli sul telecomando.
+- Se non c'è, prova il Televideo alla pagina 777.
+- Scegli l'italiano.
+# Come alzare il volume senza disturbare
+? sentire meglio la tv, cuffie
+[tutti]
+- Nel menu audio cerca Voce chiara o Dialoghi.
+- Se la TV ha il Bluetooth, collega delle cuffie senza fili.
+- Metti i sottotitoli.
+# La TV è muta
+? non si sente l'audio
+[tutti]
+- Premi il tasto Mute, quello con l'altoparlante barrato.
+- Alza il volume.
+- Controlla che non ci siano cuffie collegate.
+- Spegni e riaccendi.
+# Come rivedere un programma già andato in onda
+? raiplay, mediaset infinity, replica
+[tutti]
+- Sulla smart TV apri RaiPlay o Mediaset Infinity.
+- Se richiesto, entra con il tuo account.
+- Cerca il nome del programma.
+- Premi OK per guardare.
+! Si può fare anche dal telefono con le stesse app.
+# Come usare la guida TV
+? orari dei programmi, cosa danno stasera
+[tutti]
+- Premi il tasto Guide, EPG o Guida.
+- Scorri i canali con le frecce.
+- Premi OK su un programma per i dettagli.
+- Premi Exit per uscire.
+# Come guardare YouTube in televisione
+? video sulla tv, smart tv
+[tutti]
+- Premi Home sul telecomando.
+- Scegli YouTube.
+- Tocca la lente e scrivi cosa cerchi.
+- Premi OK sul video.
+! La TV deve essere collegata a internet.
+# Come collegare la TV al Wi-Fi
+? smart tv internet
+[tutti]
+- Premi Home o Menu.
+- Vai in Impostazioni, poi Rete.
+- Scegli la tua rete Wi-Fi.
+- Scrivi la password con il telecomando.
+# Come vedere le foto del telefono sulla TV
+? trasmettere, duplicare schermo, cast
+[iPhone]
+- Telefono e TV devono essere sullo stesso Wi-Fi.
+- Apri una foto, tocca condivisione, poi AirPlay.
+- Scegli la TV.
+[Android]
+- Telefono e TV devono essere sullo stesso Wi-Fi.
+- Tocca Trasmetti o Smart View nel pannello rapido.
+- Scegli la TV.
+# Come usare Netflix o un servizio a pagamento
+? film in streaming, serie
+[tutti]
+- Apri l'app sulla TV.
+- Entra con email e password dell'abbonamento.
+- Scegli il tuo profilo.
+- Cerca il film e premi OK.
+# Come registrare un programma
+? registrazione tv, chiavetta usb
+[tutti]
+- Controlla sul manuale se la tua TV registra su chiavetta USB.
+- Infila una chiavetta capiente.
+- Nella guida TV scegli il programma e premi Registra.
+- Lascia la TV con la spina attaccata.
+# Come mettere il timer di spegnimento
+? mi addormento davanti alla tv
+[tutti]
+- Premi Menu o il tasto Sleep.
+- Cerca Timer di spegnimento.
+- Scegli dopo quanti minuti.
+# Come vedere la partita
+? calcio in televisione, sport, serie A, nazionale, diretta
+[tutti]
+- Cerca sul giornale o su internet quale canale o servizio la trasmette.
+- Se è in chiaro, mettila sul canale indicato o apri RaiPlay.
+- Se è a pagamento, apri l'app dell'abbonamento che hai.
+! I siti che trasmettono le partite gratis di nascosto sono illegali e pieni di truffe.

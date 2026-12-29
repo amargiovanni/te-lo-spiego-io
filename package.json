@@ -1,0 +1,15 @@
+{
+  "name": "te-lo-spiego-io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "npm test && wrangler deploy"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "wrangler": "^4.177.0"
+  }
+}

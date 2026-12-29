@@ -1,0 +1,89 @@
+@ viaggi | 🚌 | Muoversi e viaggiare
+# Come usare le mappe per andare in un posto
+? navigatore, google maps, strada, indicazioni
+[tutti]
+- Apri Mappe o Google Maps.
+- Scrivi l'indirizzo o il nome del posto.
+- Tocca Indicazioni.
+- Scegli auto, mezzi o a piedi.
+- Tocca Avvia o Vai e ascolta la voce.
+! Non toccare il telefono mentre guidi.
+# Come ritrovare l'auto parcheggiata
+? dove ho lasciato la macchina
+[tutti]
+- Appena parcheggi apri le mappe.
+- Tocca il pallino blu.
+- Tocca Salva parcheggio o Segna posizione.
+- Oppure fotografa il cartello della via.
+# Come comprare un biglietto del treno
+? trenitalia, italo, frecciarossa, biglietto online
+[tutti]
+- Apri l'app Trenitalia o Italo.
+- Scrivi partenza, arrivo e giorno.
+- Scegli il treno e la tariffa.
+- Scrivi il tuo nome ed email e paga.
+- Il biglietto arriva per email e resta nell'app.
+! In stazione puoi usare la biglietteria. Chiedi le offerte per la tua età.
+# Come sapere se il treno è in ritardo
+? orari treni, binario
+[tutti]
+- Apri l'app della compagnia o il sito Viaggiatreno.
+- Scrivi il numero del treno.
+- Guarda ritardo e binario.
+- Controlla comunque i tabelloni in stazione.
+# Come convalidare il biglietto
+? obliterare, timbrare
+[tutti]
+- I biglietti di carta dei treni regionali vanno timbrati prima di salire.
+- Cerca le macchinette sul binario.
+- Sull'autobus timbra appena sali.
+- I biglietti con giorno e ora fissi di solito non si timbrano.
+# Come prendere un taxi
+? chiamare taxi
+[tutti]
+- Vai a un posteggio dei taxi o chiama il radiotaxi della tua città.
+- Di' indirizzo e destinazione.
+- Chiedi quanto costerà circa.
+- Controlla che il tassametro sia acceso.
+# Come fare il check-in di un volo
+? aereo, carta d'imbarco
+[tutti]
+- Apri l'app o il sito della compagnia aerea.
+- Scegli Check-in e scrivi codice prenotazione e cognome.
+- Inserisci i dati del documento.
+- Salva la carta d'imbarco sul telefono o stampala.
+# Come pagare il parcheggio con il telefono
+? strisce blu, app parcheggio
+[tutti]
+- Leggi sul cartello quale app si usa nella zona.
+- Scarica quella dallo store e registra targa e carta.
+- Scegli la zona e l'orario.
+- Ricorda di fermare la sosta quando te ne vai.
+# Come controllare la scadenza di bollo e revisione
+? macchina, auto, revisione
+[tutti]
+- La revisione si fa dopo 4 anni dall'immatricolazione e poi ogni 2.
+- La data dell'ultima è sul libretto.
+- Il bollo si controlla sul sito ACI o dal tabaccaio con la targa.
+- Segna le scadenze sul calendario.
+# Come sapere il tempo che farà
+? meteo, previsioni, pioggia
+[tutti]
+- Apri l'app Meteo.
+- Controlla che il paese sia quello giusto.
+- Guarda oggi e i prossimi giorni.
+- Per gli avvisi di allerta segui il tuo Comune.
+# Come fare un viaggio con le medicine
+? valigia farmaci, vacanza
+[tutti]
+- Porta le medicine nel bagaglio a mano.
+- Portane qualcuna in più.
+- Tieni la lista dei farmaci e la ricetta.
+- All'estero porta la tessera sanitaria.
+# Come trovare un autobus
+? orari bus, fermata
+[tutti]
+- Apri Google Maps e scrivi dove vuoi andare.
+- Scegli il simbolo del mezzo pubblico.
+- Leggi numero, fermata e orario.
+- Controlla anche il cartello alla fermata.

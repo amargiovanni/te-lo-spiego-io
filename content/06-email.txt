@@ -1,0 +1,111 @@
+@ email | ✉️ | La posta elettronica
+# Come leggere le email
+? posta, mail, gmail, messaggi di posta
+[tutti]
+- Apri l'app della posta: Gmail, Mail o quella del tuo gestore.
+- Vedi l'elenco: in grassetto o col pallino quelle da leggere.
+- Tocca un messaggio per aprirlo.
+- Tocca la freccia indietro per tornare.
+# Come scrivere una email
+? inviare mail, mandare posta
+[tutti]
+- Apri la posta e tocca Scrivi o il disegno con la matita.
+- In A scrivi l'indirizzo, con la chiocciola.
+- In Oggetto scrivi di cosa si tratta.
+- Scrivi il testo.
+- Tocca la freccia o Invia.
+# Come rispondere a una email
+? replica, risposta posta
+[tutti]
+- Apri il messaggio.
+- Tocca Rispondi (la freccia verso sinistra).
+- Scrivi.
+- Tocca Invia.
+# Come inoltrare una email
+? girare la mail a qualcuno
+[tutti]
+- Apri il messaggio.
+- Tocca Inoltra (la freccia verso destra).
+- Scrivi l'indirizzo di chi deve riceverla.
+- Tocca Invia.
+# Come allegare una foto o un documento
+? allegato, mandare file per posta
+[tutti]
+- Scrivi la email.
+- Tocca la graffetta o tieni il dito nel testo.
+- Scegli la foto o il file.
+- Aspetta che compaia, poi invia.
+# Come aprire un allegato
+? pdf ricevuto, scaricare allegato
+[tutti]
+- Apri la email.
+- Scendi in fondo al messaggio.
+- Tocca il riquadro con il nome del file.
+! Apri allegati solo se aspettavi quel messaggio.
+# Come salvare un allegato
+? tenere il documento ricevuto
+[tutti]
+- Apri l'allegato.
+- Tocca condivisione o i tre puntini.
+- Scegli Salva su File, Scarica o Salva.
+# Come trovare una email che non vedo
+? spam, posta indesiderata, non è arrivata
+[tutti]
+- Apri il menu della posta (tre lineette o Caselle).
+- Guarda in Spam o Posta indesiderata.
+- Prova anche la ricerca scrivendo il nome di chi l'ha mandata.
+# Come cancellare le email
+? eliminare posta, cestino
+[tutti]
+- Apri il messaggio e tocca il cestino.
+- Per tante insieme tieni il dito su una, poi tocca le altre.
+- Nel Cestino restano per un po' e si possono recuperare.
+# Come non ricevere più pubblicità per email
+? disiscriversi, newsletter, annulla iscrizione
+[tutti]
+- Apri una di quelle email di un'azienda che conosci.
+- Cerca in cima o in fondo Annulla iscrizione.
+- Conferma.
+! Se il mittente è sconosciuto non cliccare: segnala come spam.
+# Come segnalare una email di spam
+? truffa posta, indesiderata
+[tutti]
+- Apri il messaggio senza toccare link.
+- Tocca i tre puntini o la bandierina.
+- Tocca Segnala come spam o Sposta in indesiderata.
+# Come creare un indirizzo email
+? nuova casella, aprire gmail
+[tutti]
+- Apri l'app Gmail (su iPhone puoi scaricarla).
+- Tocca Aggiungi account, poi Google, poi Crea account.
+- Scrivi nome, data di nascita e l'indirizzo che vorresti.
+- Scegli una password lunga e scrivila su un foglio da tenere a casa.
+- Aggiungi il numero di telefono per il recupero.
+# Come mandare la stessa email a più persone
+? copia, CC, CCN, tanti destinatari
+[tutti]
+- Scrivi il primo indirizzo in A e premi invio.
+- Aggiungi gli altri uno dopo l'altro.
+- Se non devono vedersi tra loro, metti gli indirizzi in CCN.
+# Cosa fare se ho dimenticato la password della posta
+? recupero password email, non entro
+[tutti]
+- Nella pagina di accesso tocca Password dimenticata.
+- Scegli di ricevere il codice sul tuo telefono.
+- Scrivi il codice.
+- Crea una nuova password e scrivila sul tuo foglio.
+! Nessun operatore vero ti chiederà quel codice al telefono.
+# Cos'è la PEC e come leggerla
+? posta certificata, raccomandata elettronica
+[tutti]
+- La PEC è una email che vale come una raccomandata.
+- Apri l'app o il sito del gestore che te l'ha data.
+- Entra con indirizzo e password.
+- Leggi i messaggi: non ignorarli, possono avere scadenze.
+# Come stampare una email
+? stampa posta
+[tutti]
+- Apri il messaggio.
+- Tocca i tre puntini o la freccia di risposta.
+- Tocca Stampa.
+- Scegli la stampante e conferma.
