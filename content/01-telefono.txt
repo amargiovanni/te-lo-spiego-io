@@ -1,0 +1,447 @@
+@ telefono | 📱 | Il telefono
+# Come ingrandire le scritte del telefono
+? caratteri piccoli, non riesco a leggere, scritte grandi, testo, ci vedo poco
+[iPhone]
+- Apri Impostazioni (l'icona con la rotella grigia).
+- Tocca Schermo e luminosità.
+- Tocca Dimensioni testo.
+- Trascina il pallino verso destra finché leggi bene.
+[Android]
+- Apri Impostazioni (l'icona a forma di rotella).
+- Tocca Schermo, oppure Display.
+- Tocca Dimensioni carattere (o Dimensione e stile carattere).
+- Trascina il pallino verso destra finché leggi bene.
+# Come ingrandire anche le icone
+? icone piccole, disegni piccoli, zoom schermo
+[iPhone]
+- Apri Impostazioni.
+- Tocca Schermo e luminosità.
+- Tocca Zoom schermo (o Vista).
+- Scegli Testo più grande e conferma.
+[Android]
+- Apri Impostazioni.
+- Tocca Schermo, oppure Display.
+- Tocca Zoom schermo (o Dimensioni visualizzazione).
+- Sposta il pallino verso destra.
+# Come usare il telefono come lente di ingrandimento
+? lente, leggere etichette, bugiardino, scritte piccole sulla scatola
+[iPhone]
+- Cerca l'app Lente: scorri il dito dall'alto verso il basso in mezzo allo schermo e scrivi Lente.
+- Toccala per aprirla.
+- Punta il telefono sulla scritta.
+- Usa il cursore per ingrandire di più.
+[Android]
+- Apri la Fotocamera.
+- Punta il telefono sulla scritta.
+- Allarga due dita sullo schermo per ingrandire.
+- Se vuoi leggere con calma, scatta la foto e poi ingrandiscila.
+# Come alzare il volume della suoneria
+? non sento squillare, suono basso, sentire il telefono, suoneria
+[tutti]
+- Sul lato del telefono ci sono i tasti del volume.
+- Premi più volte il tasto in alto mentre il telefono non sta suonando musica.
+[iPhone]
+- Se non cambia: apri Impostazioni, tocca Suoni e feedback aptico.
+- Trascina il cursore Suoneria e avvisi tutto a destra.
+- Controlla il lato sinistro: se c'è la levetta del silenzioso, spingila verso lo schermo.
+[Android]
+- Se non cambia: apri Impostazioni, tocca Suoni e vibrazione.
+- Trascina tutto a destra il volume della suoneria.
+# Come togliere o mettere il silenzioso
+? muto, non suona, silenzioso, vibrazione, a teatro, in chiesa
+[iPhone]
+- Guarda in alto sul lato sinistro del telefono.
+- Se c'è una levetta: se vedi l'arancione è in silenzioso. Spingila verso lo schermo per far suonare.
+- Se c'è un tasto lungo: tienilo premuto finché lo schermo mostra la campanella.
+[Android]
+- Premi uno dei tasti del volume.
+- Tocca il simbolo della campanella o dell'altoparlante che compare di lato.
+- Scegli Suono, Vibrazione o Muto.
+# Come funziona Non disturbare
+? di notte non voglio essere disturbato, silenzio, dormire, non squilla di notte
+[iPhone]
+- Scorri il dito dall'angolo in alto a destra verso il basso.
+- Tocca Full immersion (o Non disturbare, con la mezzaluna).
+- Per spegnerlo, ripeti e tocca di nuovo la mezzaluna.
+[Android]
+- Scorri il dito dall'alto verso il basso due volte.
+- Tocca Non disturbare.
+- Per spegnerlo tocca di nuovo lo stesso pulsante.
+! Se il telefono non squilla mai, controlla che Non disturbare sia spento.
+# Come accendere la torcia
+? luce, pila, al buio, lampadina del telefono
+[iPhone]
+- Scorri il dito dall'angolo in alto a destra verso il basso.
+- Tocca il disegno della torcia.
+- Tocca di nuovo per spegnerla.
+[Android]
+- Scorri il dito dall'alto verso il basso due volte.
+- Tocca Torcia.
+- Tocca di nuovo per spegnerla.
+# Come spegnere e riaccendere il telefono
+? riavviare, bloccato, lento, non risponde
+[iPhone]
+- Tieni premuti insieme il tasto a destra e uno dei tasti del volume.
+- Quando compare la scritta, scorri verso destra per spegnere.
+- Per riaccendere tieni premuto il tasto a destra finché vedi la mela.
+[Android]
+- Tieni premuto il tasto di accensione sul lato.
+- Se si apre l'assistente vocale, premi insieme accensione e volume basso.
+- Tocca Spegni oppure Riavvia.
+! Riavviare il telefono risolve molti piccoli problemi. Tieni a mente il PIN della SIM prima di spegnere.
+# Come caricare il telefono
+? batteria scarica, caricabatterie, presa, filo, si scarica
+[tutti]
+- Infila il cavo nel caricabatterie e il caricabatterie nella presa.
+- Infila l'altra punta sotto il telefono, senza forzare.
+- Controlla che in alto compaia il fulmine sulla batteria.
+- Lascialo collegato finché è carico.
+! Usa un caricabatterie di buona qualità e non lasciare il telefono sotto il cuscino mentre carica.
+# Come far durare di più la batteria
+? si scarica subito, batteria dura poco, risparmio
+[iPhone]
+- Apri Impostazioni, poi Batteria.
+- Accendi Risparmio energetico.
+- Abbassa la luminosità dello schermo.
+[Android]
+- Apri Impostazioni, poi Batteria (o Assistenza dispositivo).
+- Accendi Risparmio energetico.
+- Abbassa la luminosità dello schermo.
+# Come vedere quanta batteria è rimasta
+? percentuale, carica, quanto manca
+[iPhone]
+- Guarda in alto a destra: c'è il disegno della pila.
+- Per vedere il numero apri Impostazioni, Batteria e accendi Livello batteria.
+[Android]
+- Guarda in alto a destra: c'è il disegno della pila.
+- Per il numero cerca Percentuale batteria nelle Impostazioni della batteria o delle notifiche.
+# Come aumentare la luminosità dello schermo
+? schermo scuro, non vedo al sole, luce dello schermo
+[iPhone]
+- Scorri il dito dall'angolo in alto a destra verso il basso.
+- Trova la barra con il sole.
+- Trascina il dito verso l'alto.
+[Android]
+- Scorri il dito dall'alto verso il basso due volte.
+- Trova la barra con il sole.
+- Trascinala verso destra.
+# Come fare in modo che lo schermo resti acceso più a lungo
+? si spegne subito, schermo nero mentre leggo
+[iPhone]
+- Apri Impostazioni, poi Schermo e luminosità.
+- Tocca Blocco automatico.
+- Scegli 5 minuti.
+! Se è attivo il Risparmio energetico questa scelta è bloccata.
+[Android]
+- Apri Impostazioni, poi Schermo.
+- Tocca Timeout schermo (o Sospensione).
+- Scegli 2 o 5 minuti.
+# Come impedire allo schermo di girarsi
+? schermo si ruota, storto, di traverso, rotazione
+[iPhone]
+- Scorri il dito dall'angolo in alto a destra verso il basso.
+- Tocca il lucchetto con la freccia rotonda.
+[Android]
+- Scorri il dito dall'alto verso il basso due volte.
+- Tocca Rotazione automatica per spegnerla (o Verticale per bloccarlo).
+# Come tornare alla schermata principale
+? mi sono perso, uscire da un'app, tornare indietro, casa
+[iPhone]
+- Se in basso c'è un tasto rotondo, premilo una volta.
+- Se non c'è, scorri il dito dal bordo in basso verso l'alto.
+[Android]
+- Se in basso ci sono tre simboli, tocca il cerchio al centro.
+- Se non ci sono, scorri il dito dal bordo in basso verso l'alto.
+# Come chiudere le app aperte
+? app aperte, chiudere tutto, telefono lento
+[iPhone]
+- Scorri dal basso verso l'alto e fermati a metà schermo (col tasto rotondo premilo due volte).
+- Vedi le app aperte una accanto all'altra.
+- Spingi ciascuna verso l'alto per chiuderla.
+[Android]
+- Tocca il quadratino o le tre lineette in basso, oppure scorri dal basso e fermati a metà.
+- Tocca Chiudi tutto, oppure spingi via le app una per una.
+# Come trovare un'app che non vedo più
+? sparita l'icona, non trovo l'applicazione, cercare app
+[iPhone]
+- Dalla schermata principale scorri il dito dall'alto verso il basso, partendo dal centro.
+- Scrivi il nome dell'app.
+- Toccala per aprirla.
+[Android]
+- Dalla schermata principale scorri il dito dal basso verso l'alto.
+- Scrivi il nome dell'app nella barra di ricerca.
+- Toccala per aprirla.
+# Come spostare un'icona sulla prima pagina
+? mettere in primo piano, spostare app, riordinare
+[tutti]
+- Tieni il dito fermo sull'icona finché si muove o compare un menu.
+- Senza alzare il dito trascinala dove vuoi.
+- Per cambiare pagina portala sul bordo dello schermo.
+- Alza il dito e tocca Fine se compare.
+# Come scaricare una nuova applicazione
+? installare app, app store, play store
+[iPhone]
+- Apri App Store (icona blu con la A).
+- Tocca la lente di ricerca e scrivi il nome.
+- Tocca Ottieni accanto all'app giusta.
+- Se chiesto, conferma con il viso, l'impronta o la password.
+[Android]
+- Apri Play Store (triangolo colorato).
+- Tocca la barra di ricerca e scrivi il nome.
+- Controlla il nome di chi la pubblica, poi tocca Installa.
+! Scarica solo dallo store ufficiale e mai da un link ricevuto per messaggio.
+# Come cancellare un'applicazione
+? eliminare app, disinstallare, fare spazio
+[iPhone]
+- Tieni il dito sull'icona dell'app.
+- Tocca Rimuovi app.
+- Tocca Elimina app e conferma.
+[Android]
+- Tieni il dito sull'icona dell'app.
+- Tocca Disinstalla e conferma.
+- Se non compare, trascina l'icona in alto su Disinstalla.
+# Come aggiornare il telefono
+? aggiornamento, nuova versione, sistema
+[tutti]
+- Collega il telefono al caricabatterie e al Wi-Fi.
+[iPhone]
+- Apri Impostazioni, Generali, Aggiornamento software.
+- Se c'è un aggiornamento, tocca Installa.
+[Android]
+- Apri Impostazioni e cerca Aggiornamento software (o Aggiornamento di sistema).
+- Tocca Scarica e installa.
+! Gli aggiornamenti servono alla sicurezza. Se un messaggio ti chiede di aggiornare con un link, non toccarlo.
+# Come fare spazio quando la memoria è piena
+? memoria piena, spazio insufficiente, non scarica
+[tutti]
+- Cancella i video lunghi che non ti servono: sono quelli che occupano di più.
+- Cancella le app che non usi.
+[iPhone]
+- Guarda cosa occupa spazio in Impostazioni, Generali, Spazio iPhone.
+- In Foto apri Eliminati di recente e svuotalo.
+[Android]
+- Guarda cosa occupa spazio in Impostazioni, Memoria (o Archiviazione).
+- Svuota il Cestino nell'app delle foto.
+# Come impostare la sveglia
+? svegliarmi, allarme, orario mattina
+[iPhone]
+- Apri l'app Orologio.
+- Tocca Sveglie, poi il segno più in alto.
+- Scegli ora e minuti e tocca il segno di conferma o Salva.
+[Android]
+- Apri l'app Orologio.
+- Tocca Sveglia, poi il segno più.
+- Scegli ora e minuti e tocca OK.
+! Il telefono deve restare acceso. La sveglia di solito suona anche col silenzioso.
+# Come usare il timer da cucina
+? contaminuti, pasta, forno, conto alla rovescia
+[tutti]
+- Apri l'app Orologio.
+- Tocca Timer.
+- Scegli i minuti.
+- Tocca Avvia. Quando suona, tocca Stop.
+# Come segnare un appuntamento sul calendario
+? promemoria, visita, ricordare, agenda
+[tutti]
+- Apri l'app Calendario.
+- Tocca il segno più.
+- Scrivi cosa devi fare.
+- Scegli giorno e ora.
+- Scegli un avviso, per esempio un giorno prima, e salva.
+# Come farsi ricordare di prendere le medicine
+? pillole, promemoria farmaci, medicina orario
+[tutti]
+- Apri l'app Orologio e crea una sveglia all'ora della medicina.
+- Nel nome (o etichetta) scrivi il nome del farmaco.
+- Scegli che si ripeta tutti i giorni.
+- Salva.
+! Per dosi e orari segui sempre il medico o il farmacista.
+# Come fare una foto dello schermo
+? screenshot, istantanea schermo, fotografare quello che vedo
+[iPhone]
+- Premi insieme il tasto a destra e il tasto del volume in alto, poi lascia subito.
+- Se c'è il tasto rotondo, premi insieme quello e il tasto laterale.
+- La trovi nell'app Foto.
+[Android]
+- Premi insieme il tasto di accensione e il volume basso.
+- La trovi in Galleria o in Foto.
+# Come scrivere parlando
+? dettare, microfono tastiera, fatica a scrivere, voce
+[tutti]
+- Tocca il punto dove vuoi scrivere: compare la tastiera.
+- Tocca il piccolo microfono sulla tastiera.
+- Parla con calma. Puoi dire «punto» e «virgola».
+- Tocca di nuovo il microfono per finire e rileggi.
+# Come copiare e incollare
+? copia incolla, riportare un testo, codice
+[tutti]
+- Tieni il dito fermo sulla parola.
+- Trascina i due segnalini per prendere tutto il testo che vuoi.
+- Tocca Copia.
+- Vai dove lo vuoi mettere, tieni il dito fermo e tocca Incolla.
+# Come correggere un errore mentre scrivo
+? cancellare lettera, spostare il cursore, sbagliato
+[tutti]
+- Tocca il punto del testo dove c'è lo sbaglio.
+- Il tasto con la freccia e la x cancella verso sinistra.
+- Scrivi la parola giusta.
+# Come scrivere numeri, accenti e simboli
+? chiocciola, euro, punto interrogativo, lettere accentate, maiuscole
+[tutti]
+- Per i numeri tocca il tasto 123 (o ?123).
+- Per le lettere accentate tieni premuta la vocale e scegli.
+- Per la maiuscola tocca la freccia in su.
+- La chiocciola @ è tra i simboli.
+# Come parlare con l'assistente vocale
+? siri, ok google, gemini, comandi a voce
+[iPhone]
+- Tieni premuto il tasto laterale (o il tasto rotondo).
+- Di' per esempio «Chiama Maria» o «Metti una sveglia alle sette».
+[Android]
+- Di' «Ok Google» oppure tieni premuto il tasto di accensione.
+- Di' per esempio «Chiama Maria» o «Che tempo fa domani».
+! Se non succede niente, l'assistente va prima attivato nelle Impostazioni.
+# Come sbloccare il telefono se ho dimenticato il codice
+? pin dimenticato, codice di sblocco, telefono bloccato
+[tutti]
+- Non provare tanti numeri a caso: dopo troppi errori il telefono si blocca.
+- Porta il telefono al negozio dove l'hai comprato o a un centro assistenza, con scontrino e documento.
+- Prima fatti aiutare da un familiare a controllare se le foto sono salvate altrove.
+! Per togliere il codice di solito bisogna cancellare tutto il telefono.
+# Come trovare il codice PUK della SIM
+? sim bloccata, pin sim sbagliato, puk
+[tutti]
+- Cerca la tessera di plastica in cui era la SIM: il PUK è scritto lì.
+- Se non la trovi, chiama il tuo operatore da un altro telefono o vai in negozio con un documento.
+- Non digitare il PUK a caso: dopo dieci errori la SIM non funziona più.
+# Come capire quanto credito o quanti giga ho
+? credito residuo, ricarica, soldi sul telefono, offerta
+[tutti]
+- Scarica o apri l'app del tuo operatore (quello scritto in alto sullo schermo).
+- Accedi: di solito arriva un codice per messaggio.
+- In prima pagina vedi credito, giga e minuti.
+- In alternativa chiama il servizio clienti stampato sulla confezione della SIM.
+# Come fare una ricarica del telefono
+? ricaricare il credito, soldi telefonino, tabaccaio
+[tutti]
+- Vai dal tabaccaio, al supermercato o in edicola.
+- Chiedi una ricarica per il tuo operatore.
+- Di' il numero di telefono e controllalo sullo schermo prima di pagare.
+- Aspetta il messaggio di conferma e conserva lo scontrino.
+# Il telefono parla da solo e non risponde ai tocchi
+? talkback, voiceover, legge tutto ad alta voce, riquadro intorno alle icone, non si apre niente
+[tutti]
+- Sono i comandi per chi non vede, accesi per sbaglio.
+- Con questi accesi un tocco seleziona e due tocchi veloci aprono.
+[Android]
+- Tieni premuti insieme i due tasti del volume per qualche secondo.
+- Se non va: Impostazioni, Accessibilità, TalkBack, e spegnilo (tocca e poi doppio tocco).
+[iPhone]
+- Premi tre volte veloci il tasto laterale (o il tasto rotondo).
+- Se non va: di' «Ehi Siri, disattiva VoiceOver».
+# Lo schermo è diventato tutto ingrandito e non riesco a tornare
+? zoom bloccato, lente attivata, icone giganti
+[iPhone]
+- Tocca due volte lo schermo con tre dita insieme.
+- Poi vai in Impostazioni, Accessibilità, Zoom, e spegnilo.
+[Android]
+- Tocca tre volte veloci lo schermo con un dito.
+- Poi vai in Impostazioni, Accessibilità, Ingrandimento, e spegnilo.
+# Il telefono è diventato in un'altra lingua
+? lingua inglese, cinese, cambiare italiano
+[tutti]
+- Apri le Impostazioni: l'icona è sempre la rotella.
+[iPhone]
+- Tocca la voce con la rotella (Generali), poi quella della lingua (Lingua e zona).
+- Aggiungi Italiano e mettilo per primo.
+[Android]
+- Cerca il simbolo del mappamondo, di solito sotto Gestione generale o Sistema.
+- Tocca Aggiungi lingua, scegli Italiano e portalo in cima.
+# Come rendere il telefono più semplice
+? modalità facile, interfaccia per anziani, accesso assistito, icone grandi
+[Android]
+- Sui Samsung: Impostazioni, Schermo, Modalità facile, e accendila.
+- Su altri telefoni cerca Modalità semplice nelle Impostazioni.
+[iPhone]
+- Ingrandisci testo e icone in Impostazioni, Schermo e luminosità.
+- Esiste anche Accesso assistito, in Accessibilità: fatti aiutare da un familiare a prepararlo.
+# Quale telefono scegliere
+? comprare smartphone, tasti o touch, telefono per anziani
+[tutti]
+- Se vuoi solo telefonare, va bene un telefono con tasti grandi.
+- Se vuoi WhatsApp e videochiamate, serve uno smartphone.
+- Scegli uno schermo grande e, se puoi, la stessa marca di chi ti aiuta.
+- Prova a tenerlo in mano in negozio prima di comprare.
+! Chiedi per quanti anni riceverà aggiornamenti.
+# Il telefono è caduto in acqua
+? bagnato, lavandino, wc
+[tutti]
+- Toglilo subito dall'acqua e spegnilo.
+- Asciugalo con un panno fuori.
+- Non metterlo in carica.
+- Non usare il phon e non metterlo sul termosifone.
+- Portalo presto in assistenza.
+# Il telefono scotta
+? surriscaldato, caldo, temperatura
+[tutti]
+- Staccalo dal caricabatterie.
+- Toglilo dal sole e levagli la custodia.
+- Spegnilo e aspetta che si raffreddi.
+- Se è gonfio o succede spesso, portalo in assistenza.
+! Se la batteria è gonfia non caricarlo più.
+# Il telefono dice Nessuna SIM o Nessun servizio
+? non prende, niente campo, linea
+[tutti]
+- Accendi e spegni il modo aereo.
+- Riavvia il telefono.
+- Spostati vicino a una finestra o fuori.
+- Se resta così, porta il telefono al negozio del tuo operatore.
+# Come pulire il telefono
+? schermo sporco, impronte, disinfettare
+[tutti]
+- Spegnilo e stacca il cavo.
+- Passa un panno morbido appena umido.
+- Non spruzzare liquidi direttamente sopra.
+- Pulisci i forellini con un pennellino asciutto.
+# Arrivano troppe notifiche
+? avvisi continui, suona sempre, togliere avvisi
+[iPhone]
+- Apri Impostazioni, Notifiche.
+- Tocca l'app che disturba.
+- Spegni Consenti notifiche.
+[Android]
+- Apri Impostazioni, Notifiche, Notifiche delle app.
+- Spegni l'interruttore accanto alle app che disturbano.
+# Come collegare un apparecchio acustico al telefono
+? protesi uditiva, sentire con apparecchio
+[tutti]
+- Controlla con l'audioprotesista che il tuo modello si colleghi.
+- Accendi il Bluetooth sul telefono.
+[iPhone]
+- Apri Impostazioni, Accessibilità, Apparecchi acustici, e scegli il tuo.
+[Android]
+- Apri Impostazioni, Accessibilità, Apparecchi acustici, oppure usa l'app del produttore.
+# Come usare il tasto SOS
+? emergenza dal telefono, pulsante soccorso
+[iPhone]
+- Tieni premuti il tasto laterale e un tasto del volume finché compare SOS.
+- Scorri Chiamata di emergenza.
+[Android]
+- Apri Impostazioni, Sicurezza ed emergenza, SOS, e accendilo.
+- Di solito poi basta premere cinque volte veloci il tasto di accensione.
+! Non provarlo per gioco: chiama davvero i soccorsi.
+# Ho dimenticato la password dell'account del telefono
+? account google, ID apple, apple account
+[tutti]
+- Alla richiesta tocca Password dimenticata.
+- Ricevi il codice sul tuo numero o sulla email.
+- Scegli una nuova password e scrivila sul tuo quaderno.
+- Se non riesci, chiedi a un centro assistenza con lo scontrino del telefono.
+# Come passare tutto su un telefono nuovo
+? cambiare telefono, trasferire rubrica e foto
+[tutti]
+- Carica bene tutti e due i telefoni e collegali al Wi-Fi.
+- Accendi il nuovo e tienilo vicino al vecchio.
+- Scegli di copiare i dati dall'altro telefono e segui le istruzioni.
+- Non cancellare il vecchio finché non hai controllato rubrica, foto e WhatsApp.
+! Se puoi, fallo con un familiare o in negozio.

@@ -1,0 +1,10 @@
+{
+  "name": "te-lo-spiego-io",
+  "account_id": "3842b42b3d183db78cf2a8a5e7a805d9",
+  "compatibility_date": "2026-12-01",
+  "main": "src/worker.js",
+  "build": { "command": "node scripts/build.mjs", "watch_dir": ["content", "src/web"] },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "telospiegoio.margio.uk", "custom_domain": true }]
+}

@@ -1,0 +1,172 @@
+@ chiamate | 📞 | Chiamate e rubrica
+# Come rispondere a una chiamata
+? squilla, accettare la telefonata
+[iPhone]
+- Se il telefono è libero, tocca il pulsante verde.
+- Se è bloccato, scorri il cursore verso destra.
+[Android]
+- Tocca il pulsante verde, oppure trascinalo verso l'alto.
+- Segui la freccia che vedi sullo schermo.
+# Come rifiutare o chiudere una chiamata
+? riattaccare, mettere giù, non rispondere
+[tutti]
+- Per chiudere tocca il pulsante rosso.
+- Per non rispondere tocca il rosso mentre squilla.
+- Se non vedi il rosso, premi una volta il tasto laterale per zittire.
+# Come chiamare un numero
+? telefonare, comporre numero, tastiera
+[tutti]
+- Apri l'app Telefono (la cornetta).
+- Tocca Tastierino o il disegno con i puntini.
+- Scrivi il numero.
+- Tocca il pulsante verde.
+# Come chiamare qualcuno dalla rubrica
+? contatti, chiamare un nome, telefonare a mio figlio
+[tutti]
+- Apri l'app Telefono.
+- Tocca Contatti.
+- Scrivi le prime lettere del nome nella ricerca.
+- Tocca il nome e poi la cornetta.
+# Come salvare un numero in rubrica
+? aggiungere contatto, memorizzare numero, nuovo nome
+[iPhone]
+- Apri Telefono e tocca Contatti.
+- Tocca il segno più in alto.
+- Scrivi nome e numero.
+- Tocca Fine o il segno di conferma.
+[Android]
+- Apri l'app Contatti (o Telefono, poi Contatti).
+- Tocca il segno più.
+- Scrivi nome e numero.
+- Tocca Salva.
+# Come salvare il numero di chi mi ha appena chiamato
+? numero sconosciuto salvare, ultimo numero
+[tutti]
+- Apri Telefono e tocca Recenti (o Registro).
+- Tocca il numero o la i accanto.
+- Tocca Aggiungi ai contatti (o Crea nuovo contatto).
+- Scrivi il nome e salva.
+# Come vedere chi mi ha chiamato
+? chiamate perse, registro, recenti
+[tutti]
+- Apri l'app Telefono.
+- Tocca Recenti (o Registro).
+- Le chiamate in rosso o con la freccia rossa sono quelle perse.
+- Tocca il nome per richiamare.
+! Non richiamare numeri sconosciuti, specie con prefisso straniero.
+# Come cambiare o correggere un contatto
+? modificare numero in rubrica, nome sbagliato
+[tutti]
+- Apri Contatti e tocca il nome.
+- Tocca Modifica (o la matita).
+- Correggi quello che serve.
+- Tocca Fine o Salva.
+# Come cancellare un contatto
+? eliminare numero rubrica
+[tutti]
+- Apri Contatti e tocca il nome.
+- Tocca Modifica (o i tre puntini).
+- Scendi in fondo e tocca Elimina.
+- Conferma.
+# Come mettere i numeri preferiti a portata di dito
+? preferiti, chiamata rapida, figli
+[iPhone]
+- Apri Contatti e tocca il nome.
+- Scendi e tocca Aggiungi a Preferiti.
+- Li trovi in Telefono, alla voce Preferiti.
+[Android]
+- Apri Contatti e tocca il nome.
+- Tocca la stella in alto.
+- Li trovi tra i Preferiti nell'app Telefono.
+# Come parlare in vivavoce
+? altoparlante, non sento bene durante la chiamata, mani libere
+[tutti]
+- Durante la chiamata allontana il telefono dall'orecchio.
+- Tocca Vivavoce o il disegno dell'altoparlante.
+- Tocca di nuovo per tornare normale.
+# Come alzare il volume durante una telefonata
+? non sento la voce, sentire meglio, voce bassa
+[tutti]
+- Mentre stai parlando premi il tasto del volume in alto sul lato.
+- Se non basta, tocca Vivavoce.
+- Controlla che i fori dell'audio non siano coperti o sporchi.
+! Se usi un apparecchio acustico, nelle impostazioni di accessibilità c'è la voce per gli apparecchi acustici.
+# Come bloccare un numero che disturba
+? call center, pubblicità, numero molesto, spam
+[iPhone]
+- Apri Telefono, poi Recenti.
+- Tocca la i accanto al numero.
+- Scendi e tocca Blocca contatto.
+[Android]
+- Apri Telefono, poi il registro chiamate.
+- Tieni il dito sul numero.
+- Tocca Blocca (o Segnala come spam).
+# Come smettere di ricevere chiamate pubblicitarie
+? registro opposizioni, call center, offerte al telefono
+[tutti]
+- Il servizio gratuito si chiama Registro Pubblico delle Opposizioni.
+- Vai sul sito registrodelleopposizioni.it, anche con l'aiuto di un familiare.
+- Iscrivi il tuo numero fisso e il cellulare.
+! L'iscrizione riduce le chiamate dei venditori in regola, ma non ferma i truffatori.
+# Come ascoltare la segreteria telefonica
+? messaggi vocali lasciati, voicemail
+[tutti]
+- Cerca il messaggio dell'operatore che ti avvisa della chiamata o del messaggio in segreteria.
+- Chiama il numero indicato nel messaggio.
+- Segui la voce e premi i numeri richiesti.
+- Se non vuoi la segreteria, chiedi all'operatore di disattivarla.
+# Come fare una videochiamata
+? vedere i nipoti, chiamata con video, faccia
+[tutti]
+- Apri WhatsApp e tocca il nome della persona.
+- Tocca il disegno della telecamera in alto.
+- Tieni il telefono davanti al viso, un po' più in alto del mento.
+- Per chiudere tocca il pulsante rosso.
+! Conviene essere collegati al Wi-Fi.
+# Come girare la telecamera in videochiamata
+? far vedere la stanza, fotocamera posteriore
+[tutti]
+- Durante la videochiamata tocca una volta lo schermo.
+- Tocca il disegno della telecamera con le frecce.
+- Tocca di nuovo per tornare a inquadrare te.
+# Come mettere il numero di emergenza per i soccorritori
+? ICE, scheda medica, contatti emergenza, allergie
+[iPhone]
+- Apri l'app Salute.
+- Tocca la tua foto in alto, poi Cartella clinica.
+- Scrivi allergie, farmaci e contatti di emergenza.
+- Accendi Mostra quando bloccato.
+[Android]
+- Apri Impostazioni e cerca Informazioni di emergenza (o Sicurezza ed emergenza).
+- Aggiungi le informazioni mediche.
+- Aggiungi i contatti di emergenza.
+# Come chiamare i soccorsi
+? 112, ambulanza, carabinieri, pompieri, emergenza, sto male, incendio
+[tutti]
+- Chiama il 112: è gratis e funziona anche senza credito.
+- Di' subito dove sei: via, numero, piano, paese.
+- Spiega cosa succede e quante persone stanno male.
+- Non chiudere finché non te lo dice l'operatore.
+! Se è un'emergenza chiama adesso, non cercare altre guide.
+# Come inviare un SMS
+? messaggino, messaggio normale senza internet
+[tutti]
+- Apri l'app Messaggi.
+- Tocca la matita o il segno per un nuovo messaggio.
+- Scrivi il nome o il numero.
+- Scrivi il testo e tocca la freccia.
+# Come leggere e cancellare gli SMS
+? messaggi ricevuti, eliminare messaggini
+[tutti]
+- Apri l'app Messaggi.
+- Tocca il nome o il numero per leggere.
+- Per cancellare tieni il dito sulla conversazione (su iPhone scorrila verso sinistra).
+- Tocca Elimina.
+! Non toccare i link negli SMS che parlano di pacchi, banca o multe.
+# Come chiamare l'estero
+? prefisso internazionale, parenti all'estero, costo
+[tutti]
+- Prima del numero scrivi il segno più (tieni premuto lo zero).
+- Poi il prefisso del Paese, per esempio 41 per la Svizzera o 49 per la Germania.
+- Poi il numero.
+! Può costare molto. Con WhatsApp e il Wi-Fi non paghi la telefonata.

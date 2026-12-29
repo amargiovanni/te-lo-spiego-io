@@ -1,0 +1,30 @@
+// Trasforma content/*.txt e i file di src/web in src/generated.js.
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { parseCategoria } from './parse.mjs';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const read = (p, enc = 'utf8') => readFileSync(root + p, enc);
+
+const categorie = readdirSync(root + 'content').filter(f => f.endsWith('.txt')).sort()
+  .map(f => parseCategoria(read('content/' + f), f));
+const guide = categorie.flatMap(c => c.guide.map(g => ({ ...g, cat: c.id })));
+const visti = new Set();
+for (const g of guide) {
+  if (visti.has(g.slug)) throw new Error('Titolo doppio: ' + g.titolo);
+  visti.add(g.slug);
+}
+
+const font = peso => read(`node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-${peso}-normal.woff2`, 'base64');
+const out = {
+  CATEGORIE: categorie.map(({ id, emoji, nome }) => ({ id, emoji, nome })),
+  GUIDE: guide,
+  CSS: read('src/web/stile.css'),
+  APP_JS: read('src/web/app.js'),
+  CERCA_JS: read('src/cerca.js'),
+  FONT: { 400: font(400), 700: font(700) },
+  ICONA_PNG: read('src/web/icona.png', 'base64'),
+};
+writeFileSync(root + 'src/generated.js',
+  Object.entries(out).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join(''));
+console.log(`${guide.length} guide in ${categorie.length} argomenti`);

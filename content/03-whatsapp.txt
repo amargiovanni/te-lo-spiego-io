@@ -1,0 +1,316 @@
+@ whatsapp | 💬 | WhatsApp
+# Come mandare un messaggio su WhatsApp
+? scrivere, chattare, uozzap, whatsup
+[tutti]
+- Apri WhatsApp (il fumetto verde con la cornetta).
+- Tocca il nome della persona. Se non c'è, tocca il segno di nuova chat e cercala.
+- Tocca lo spazio bianco in basso e scrivi.
+- Tocca la freccia per inviare.
+# Come mandare un messaggio vocale
+? audio, registrare la voce, microfono
+[tutti]
+- Apri la chat della persona.
+- Tieni il dito premuto sul microfono in basso a destra.
+- Parla.
+- Alza il dito: il messaggio parte.
+! Per annullare, senza alzare il dito scorri verso sinistra.
+# Come ascoltare un vocale senza farlo sentire a tutti
+? privato, orecchio, ascoltare audio
+[tutti]
+- Tocca il triangolo del messaggio.
+- Porta subito il telefono all'orecchio, come una telefonata.
+- La voce esce dalla parte alta del telefono.
+# Come ascoltare i vocali più veloci o più lenti
+? velocità audio, parlano troppo veloce
+[tutti]
+- Fai partire il messaggio vocale.
+- Accanto compare un numero come 1x.
+- Toccalo per cambiare velocità.
+# Come mandare una foto
+? inviare immagine, spedire fotografia
+[tutti]
+- Apri la chat della persona.
+- Tocca il segno più o la graffetta accanto allo spazio per scrivere.
+- Tocca Foto o Galleria.
+- Tocca la foto che vuoi.
+- Tocca la freccia per inviare.
+# Come fare una foto e mandarla subito
+? scattare in chat, fotocamera whatsapp
+[tutti]
+- Apri la chat.
+- Tocca il disegno della macchina fotografica.
+- Tocca il cerchio per scattare.
+- Tocca la freccia per inviare.
+# Come mandare più foto insieme
+? tante foto, album
+[tutti]
+- Apri la chat, tocca più o graffetta, poi Foto.
+- Tieni il dito sulla prima foto.
+- Tocca le altre che vuoi.
+- Conferma e tocca la freccia.
+# Come mandare un video
+? inviare filmato
+[tutti]
+- Apri la chat.
+- Tocca più o graffetta, poi Foto o Galleria.
+- Tocca il video.
+- Tocca la freccia.
+! I video molto lunghi vengono tagliati o non partono.
+# Come salvare una foto ricevuta
+? scaricare immagine, tenere la foto
+[iPhone]
+- Tocca la foto per aprirla grande.
+- Tocca il pulsante di condivisione (quadrato con freccia).
+- Tocca Salva. La trovi nell'app Foto.
+[Android]
+- Tocca la foto per aprirla grande.
+- Tocca i tre puntini in alto.
+- Tocca Salva (o Visualizza in galleria). La trovi in Galleria.
+# Come inoltrare un messaggio a un'altra persona
+? girare, mandare avanti, condividere messaggio
+[tutti]
+- Tieni il dito sul messaggio.
+- Tocca Inoltra (la freccia verso destra).
+- Scegli a chi mandarlo.
+- Tocca la freccia per inviare.
+! Prima di inoltrare una notizia chiediti se è vera.
+# Come rispondere a un messaggio preciso
+? citare, rispondere a quello
+[tutti]
+- Tieni il dito sul messaggio, oppure scorrilo verso destra.
+- Se serve tocca Rispondi.
+- Scrivi e invia.
+# Come mettere un pollice o un cuore a un messaggio
+? reazione, faccina sul messaggio, mi piace
+[tutti]
+- Tieni il dito sul messaggio.
+- Compaiono le faccine.
+- Toccane una.
+# Come mandare le faccine
+? emoji, emoticon, sorriso, disegnini
+[tutti]
+- Apri la chat e tocca lo spazio per scrivere.
+- Tocca il disegno della faccina (nella tastiera o accanto allo spazio).
+- Tocca le faccine che vuoi.
+- Tocca la freccia.
+# Come cancellare un messaggio mandato per sbaglio
+? eliminare per tutti, ho sbagliato persona
+[tutti]
+- Tieni il dito sul messaggio.
+- Tocca Elimina (il cestino).
+- Tocca Elimina per tutti.
+! Si può fare solo entro un paio di giorni, e l'altro può averlo già letto.
+# Come correggere un messaggio già mandato
+? modificare, errore di scrittura
+[tutti]
+- Tieni il dito sul messaggio.
+- Tocca Modifica (o la matita).
+- Correggi e conferma.
+! Si può fare solo entro pochi minuti dall'invio.
+# Cosa significano le spunte di WhatsApp
+? due segni, spunte blu, ha letto, baffi
+[tutti]
+- Un orologio: il messaggio non è ancora partito.
+- Una spunta grigia: è partito.
+- Due spunte grigie: è arrivato.
+- Due spunte blu: è stato letto.
+# Come ingrandire le scritte di WhatsApp
+? caratteri chat piccoli
+[iPhone]
+- WhatsApp usa la grandezza scelta per tutto il telefono.
+- Apri Impostazioni, Schermo e luminosità, Dimensioni testo.
+- Trascina verso destra.
+[Android]
+- Apri WhatsApp, tocca i tre puntini (o Tu) e Impostazioni.
+- Tocca Chat.
+- Tocca Dimensione caratteri e scegli Grande.
+# Come ingrandire una foto ricevuta
+? zoom, vedere meglio, allargare
+[tutti]
+- Tocca la foto per aprirla.
+- Appoggia due dita e allontanale tra loro.
+- Per tornare tocca la freccia indietro.
+# Come creare un gruppo
+? gruppo famiglia, più persone insieme
+[tutti]
+- Apri WhatsApp e tocca il segno di nuova chat (su Android anche i tre puntini).
+- Tocca Nuovo gruppo.
+- Tocca le persone da aggiungere, poi Avanti.
+- Scrivi il nome del gruppo e conferma.
+# Come uscire da un gruppo
+? abbandonare gruppo, lasciare
+[tutti]
+- Apri il gruppo.
+- Tocca il nome del gruppo in alto.
+- Scendi in fondo e tocca Esci dal gruppo.
+- Conferma.
+# Come far stare zitto un gruppo che disturba
+? silenziare, troppe notifiche, suona sempre
+[tutti]
+- Apri il gruppo.
+- Tocca il nome in alto.
+- Tocca Silenzia (o Disattiva notifiche).
+- Scegli per quanto tempo.
+# Come aggiungere un nuovo contatto su WhatsApp
+? numero nuovo non compare
+[tutti]
+- Salva il numero in rubrica.
+- Apri WhatsApp e tocca il segno di nuova chat.
+- Cerca il nome. Se non c'è, aggiorna l'elenco dai tre puntini o tirando giù.
+# Come bloccare qualcuno su WhatsApp
+? sconosciuto, molesto, segnalare
+[tutti]
+- Apri la chat di quella persona.
+- Tocca il numero o il nome in alto.
+- Scendi e tocca Blocca. Puoi anche toccare Segnala.
+# Come proteggermi se uno sconosciuto mi scrive
+? numero che non conosco, messaggio strano, offerta di lavoro
+[tutti]
+- Non rispondere e non toccare i link.
+- Non dare codici, soldi o documenti.
+- Tocca il numero in alto, poi Blocca e Segnala.
+- Se dice di essere un parente, chiamalo al numero che conoscevi già.
+# Come difendere il mio WhatsApp con un PIN
+? verifica in due passaggi, rubato account, sicurezza
+[tutti]
+- Apri WhatsApp, poi Impostazioni.
+- Tocca Account.
+- Tocca Verifica in due passaggi e Attiva.
+- Scegli un PIN di sei numeri e aggiungi la tua email.
+! Non dire a nessuno il codice che ti arriva per SMS. È il modo più comune di rubare WhatsApp.
+# Cosa fare se mi hanno rubato WhatsApp
+? account violato, non entro più, scrivono a nome mio
+[tutti]
+- Apri WhatsApp e registra di nuovo il tuo numero.
+- Scrivi il codice che arriva per SMS: chi è entrato viene buttato fuori.
+- Avvisa subito familiari e amici di non mandare soldi.
+- Se hai perso soldi o dati, fai denuncia alla Polizia Postale.
+# Come scegliere chi vede la mia foto
+? privacy, immagine profilo, chi mi vede
+[tutti]
+- Apri WhatsApp, poi Impostazioni.
+- Tocca Privacy.
+- Tocca Immagine del profilo.
+- Scegli I miei contatti.
+# Come cambiare la mia foto su WhatsApp
+? foto profilo, mettere la mia faccia
+[tutti]
+- Apri WhatsApp, poi Impostazioni (o la scheda Tu).
+- Tocca il cerchio con la tua foto.
+- Tocca Modifica e scegli una foto o scattala.
+- Conferma.
+# Come vedere gli Stati
+? storie, foto che spariscono, aggiornamenti
+[tutti]
+- Apri WhatsApp.
+- Tocca Aggiornamenti in basso (o i cerchi in cima alle chat).
+- Tocca il cerchio di una persona per vedere il suo stato.
+# Come pubblicare uno Stato
+? mettere foto per tutti, storia
+[tutti]
+- Apri WhatsApp, poi Aggiornamenti.
+- Tocca il tuo cerchio o la macchina fotografica.
+- Scegli o scatta la foto.
+- Tocca la freccia. Sparisce dopo 24 ore.
+! Lo vedono i tuoi contatti: non mettere documenti, indirizzo o quando sei in vacanza.
+# Come mandare la mia posizione
+? dove sono, mappa, venitemi a prendere
+[tutti]
+- Apri la chat e tocca più o graffetta.
+- Tocca Posizione.
+- Consenti l'accesso alla posizione, se lo chiede.
+- Tocca Invia posizione attuale.
+# Come cercare un vecchio messaggio
+? ritrovare, lente, cosa mi aveva scritto
+[tutti]
+- Apri WhatsApp.
+- Tocca la lente o lo spazio Cerca in alto.
+- Scrivi una parola del messaggio.
+- Tocca il risultato.
+# Come mettere in cima le chat importanti
+? fissare, famiglia sempre in alto
+[tutti]
+- Tieni il dito sulla chat (su iPhone scorri verso destra).
+- Tocca il disegno della puntina, o Fissa.
+# Come ritrovare una chat sparita
+? archiviata, non c'è più la conversazione
+[tutti]
+- Apri la lista delle chat.
+- Scorri fino in cima (o in fondo) e tocca Archiviate.
+- Tieni il dito sulla chat (su iPhone scorrila).
+- Tocca Estrai o Rimuovi dall'archivio.
+# Come salvare i messaggi prima di cambiare telefono
+? backup, copia delle chat
+[tutti]
+- Collegati al Wi-Fi.
+- Apri WhatsApp, Impostazioni, Chat.
+- Tocca Backup delle chat.
+- Tocca Esegui backup ora e aspetta la fine.
+# Come liberare spazio da WhatsApp
+? troppe foto ricevute, memoria piena
+[tutti]
+- Apri WhatsApp, Impostazioni.
+- Tocca Spazio e dati, poi Gestisci spazio.
+- Tocca i file più grandi.
+- Selezionali e cancellali.
+# Come non scaricare da solo tutte le foto
+? download automatico, galleria piena di foto altrui
+[tutti]
+- Apri WhatsApp, Impostazioni, Spazio e dati.
+- Sotto Download automatico media apri ogni voce.
+- Scegli Mai, oppure solo con Wi-Fi.
+# Come mandare un documento
+? inviare pdf, ricetta, referto
+[tutti]
+- Apri la chat e tocca più o graffetta.
+- Tocca Documento.
+- Scegli il file.
+- Tocca Invia.
+! Mandali solo a persone che conosci bene.
+# Come fotografare un foglio e mandarlo dritto
+? scansionare, ricetta medica foto, lettera
+[tutti]
+- Appoggia il foglio su un tavolo ben illuminato.
+- Nella chat tocca la macchina fotografica.
+- Inquadra tutto il foglio senza fare ombra e scatta.
+- Controlla che si legga, poi invia.
+# Come fare una chiamata di gruppo
+? videochiamata con tanti, nipoti insieme
+[tutti]
+- Apri il gruppo.
+- Tocca la telecamera o la cornetta in alto.
+- Conferma Chiama.
+- Per chiudere tocca il rosso.
+# Come mettere una foto come sfondo delle chat
+? cambiare sfondo whatsapp
+[tutti]
+- Apri una chat e tocca il nome in alto.
+- Tocca Tema o Sfondo.
+- Scegli un colore o una tua foto.
+# Cosa fare se WhatsApp non manda i messaggi
+? non funziona, orologio accanto al messaggio, non arrivano
+[tutti]
+- Controlla di avere internet: apri un sito qualsiasi.
+- Spegni e riaccendi il Wi-Fi o i dati mobili.
+- Riavvia il telefono.
+- Controlla nello store se WhatsApp va aggiornato.
+# Ho cancellato WhatsApp per sbaglio
+? sparito, rimettere, reinstallare, mettere whatsapp, installare, scaricare whatsapp
+[tutti]
+- Apri App Store o Play Store.
+- Cerca WhatsApp e installalo.
+- Scrivi il tuo numero e poi il codice che arriva per SMS.
+- Se propone di ripristinare le chat, accetta.
+# Come usare WhatsApp sul computer
+? whatsapp web, tastiera grande
+[tutti]
+- Sul computer apri web.whatsapp.com.
+- Sul telefono apri WhatsApp, Impostazioni, Dispositivi collegati.
+- Tocca Collega un dispositivo e inquadra il quadrato sullo schermo.
+! Non farlo mai perché te lo chiede uno sconosciuto: leggerebbe tutti i tuoi messaggi.
+# Come controllare che nessuno legga i miei messaggi
+? dispositivi collegati, spiato
+[tutti]
+- Apri WhatsApp, Impostazioni.
+- Tocca Dispositivi collegati.
+- Se vedi un computer che non conosci, toccalo e scegli Disconnetti.

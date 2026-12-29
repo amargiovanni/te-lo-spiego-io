@@ -1,0 +1,88 @@
+@ svago | 🎵 | Musica, video e passatempi
+# Come guardare video su YouTube
+? filmati, canzoni, ricette video
+[tutti]
+- Apri YouTube.
+- Tocca la lente.
+- Scrivi cosa vuoi vedere.
+- Tocca il video.
+- Se parte la pubblicità, aspetta o tocca Salta.
+# Come ascoltare la radio dal telefono
+? stazioni radio
+[tutti]
+- Scarica l'app della tua radio, per esempio RaiPlay Sound.
+- Aprila e tocca Radio o In diretta.
+- Scegli la stazione.
+! Con il Wi-Fi non consumi i giga.
+# Come ascoltare le canzoni di una volta
+? musica, spotify, cantante preferito
+[tutti]
+- Apri YouTube o Spotify.
+- Cerca il nome del cantante.
+- Tocca la canzone.
+# Come leggere il giornale sul telefono
+? notizie, quotidiano
+[tutti]
+- Apri il browser e scrivi il nome del giornale.
+- Tocca il sito ufficiale.
+- Scorri e tocca il titolo che ti interessa.
+! Alcuni articoli si pagano: leggi bene prima di abbonarti.
+# Come ascoltare un libro
+? audiolibri, leggere con le orecchie, vista
+[tutti]
+- Chiedi in biblioteca se prestano audiolibri.
+- Su RaiPlay Sound ci sono letture gratuite.
+- Ci sono anche app a pagamento: controlla il prezzo prima.
+# Come far leggere il telefono ad alta voce
+? sintesi vocale, non vedo bene, leggimi
+[iPhone]
+- Apri Impostazioni, Accessibilità, Leggi e parla (o Contenuto letto ad alta voce).
+- Accendi Pronuncia schermata.
+- Scorri due dita dall'alto verso il basso per far leggere.
+[Android]
+- Apri Impostazioni, Accessibilità.
+- Cerca Ascolta selezione (Seleziona per ascoltare) e accendilo.
+- Tocca il suo pulsante e poi il testo.
+# Come giocare a carte o ai cruciverba
+? passatempo, solitario, sudoku
+[tutti]
+- Apri lo store delle app.
+- Cerca il gioco, per esempio solitario o cruciverba.
+- Scegli uno con molte recensioni buone e installalo.
+- Chiudi la pubblicità con la X.
+! Non comprare crediti o premi dentro il gioco senza pensarci.
+# Come iscriversi a Facebook
+? social, amici di una volta
+[tutti]
+- Scarica l'app Facebook.
+- Tocca Crea nuovo account.
+- Scrivi nome, data di nascita, telefono o email.
+- Scegli una password.
+- Nelle impostazioni della privacy scegli che i post li vedano solo gli amici.
+# Come riconoscere un falso profilo su Facebook
+? richiesta di amicizia strana, profilo copiato
+[tutti]
+- Guarda se ha pochi amici e poche foto.
+- Se è un amico che hai già, probabilmente è una copia.
+- Non accettare e segnala il profilo.
+# Come trovare una ricetta di cucina
+? cucinare, come si fa il dolce
+[tutti]
+- Apri il browser o YouTube.
+- Scrivi ricetta e il nome del piatto.
+- Scegli un risultato chiaro.
+- Tieni lo schermo acceso mentre cucini.
+# Come fare gli auguri con una bella immagine
+? cartolina di compleanno, buon Natale
+[tutti]
+- Scegli una tua foto bella.
+- Tocca Modifica e scrivi Auguri.
+- Salva.
+- Mandala su WhatsApp.
+# Come guardare le foto di famiglia a schermo intero
+? presentazione foto, scorrere
+[tutti]
+- Apri l'album.
+- Tocca la prima foto.
+- Scorri col dito verso sinistra per la successiva.
+- Se c'è Presentazione, toccala e vanno da sole.

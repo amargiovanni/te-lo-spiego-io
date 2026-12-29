@@ -1,0 +1,127 @@
+@ casa | 🏠 | Casa ed elettrodomestici
+# È saltata la corrente
+? luce andata via, contatore scattato, salvavita
+[tutti]
+- Prendi una torcia e non le candele.
+- Guarda se anche i vicini sono senza luce.
+- Stacca l'ultimo apparecchio acceso.
+- Rialza la levetta del quadro di casa o del contatore.
+- Se scatta di nuovo, chiama un elettricista.
+! Non toccare il quadro con le mani bagnate.
+# Sento odore di gas
+? fuga di gas, puzza
+[tutti]
+- Non accendere luci, fornelli o telefono in casa.
+- Apri le finestre.
+- Chiudi il rubinetto del gas.
+- Esci e chiama da fuori il pronto intervento scritto in bolletta, oppure il 112.
+# C'è una perdita d'acqua
+? allagamento, tubo rotto
+[tutti]
+- Chiudi il rubinetto generale dell'acqua.
+- Stacca la corrente se l'acqua è vicina a prese o apparecchi.
+- Metti stracci e bacinelle.
+- Chiama un idraulico e avvisa i vicini o l'amministratore.
+# Come usare la lavatrice
+? bucato, lavaggio, programma
+[tutti]
+- Dividi i bianchi dai colorati.
+- Non riempire troppo il cestello.
+- Metti il detersivo nella vaschetta.
+- Scegli programma e temperatura: 30 gradi va bene per quasi tutto.
+- Premi Avvio.
+# Cosa vogliono dire i simboli sull'etichetta dei vestiti
+? lavaggio etichetta, bacinella, triangolo
+[tutti]
+- Bacinella con numero: temperatura massima di lavaggio.
+- Bacinella con la mano: solo a mano.
+- Triangolo: candeggina.
+- Ferro da stiro con puntini: più puntini, più caldo.
+- Una X sopra il simbolo vuol dire vietato.
+# Come usare la lavastoviglie
+? piatti, sale, brillantante
+[tutti]
+- Togli i resti di cibo.
+- Metti i piatti in modo che l'acqua arrivi ovunque.
+- Metti la pastiglia nello sportellino.
+- Scegli il programma e avvia.
+- Controlla ogni tanto sale e brillantante.
+# Come usare il forno a microonde
+? scaldare, micro
+[tutti]
+- Metti il cibo in un piatto adatto, senza metallo né alluminio.
+- Copri con un coperchio per microonde.
+- Scegli potenza e tempo.
+- Premi Avvio e mescola a metà.
+# Come regolare il riscaldamento
+? termostato, caldaia, temperatura casa
+[tutti]
+- Cerca il termostato sul muro.
+- Usa le frecce o la rotella per scegliere la temperatura.
+- Intorno ai 20 gradi si sta bene e si risparmia.
+- Se non scalda, controlla che la caldaia sia accesa.
+# La caldaia è in blocco
+? niente acqua calda, errore caldaia
+[tutti]
+- Leggi il codice di errore sul display.
+- Controlla la pressione: di solito deve stare tra 1 e 1,5 bar.
+- Premi una volta il tasto di sblocco o Reset.
+- Se si ferma di nuovo, chiama il tecnico.
+# Come usare il condizionatore
+? aria condizionata, climatizzatore, caldo
+[tutti]
+- Accendi col telecomando.
+- Scegli il fiocco di neve per raffreddare, il sole per scaldare.
+- D'estate metti 26 o 27 gradi.
+- Non puntare l'aria addosso.
+- Pulisci i filtri a inizio stagione.
+# Come differenziare i rifiuti
+? raccolta differenziata, dove si butta
+[tutti]
+- Guarda il calendario o il sito del tuo Comune: le regole cambiano da paese a paese.
+- Carta pulita nella carta, resti di cibo nell'umido.
+- Pile e farmaci scaduti negli appositi contenitori.
+- Per mobili ed elettrodomestici prenota il ritiro ingombranti.
+# Come usare il forno di casa
+? cuocere, temperatura, ventilato
+[tutti]
+- Togli tutto quello che non deve stare dentro.
+- Scegli il modo, statico o ventilato.
+- Scegli i gradi e aspetta che scaldi.
+- Usa i guanti da forno.
+# Come sbrinare il freezer
+? ghiaccio nel congelatore
+[tutti]
+- Sposta i cibi in una borsa frigo.
+- Stacca la spina e apri lo sportello.
+- Metti stracci per l'acqua.
+- Non staccare il ghiaccio con coltelli.
+- Asciuga e riattacca.
+# Come usare il citofono con video
+? videocitofono, aprire il portone
+[tutti]
+- Quando suona, solleva la cornetta o premi il tasto parla.
+- Chiedi chi è e guarda lo schermo.
+- Apri col tasto della chiave solo se conosci la persona.
+# Come collegare Alexa o un altoparlante intelligente
+? assistente in casa, google home, echo
+[tutti]
+- Attacca l'altoparlante alla presa.
+- Scarica sul telefono l'app Alexa o Google Home.
+- Segui le istruzioni per collegarlo al Wi-Fi.
+- Prova a dire: che ore sono.
+# Cosa chiedere ad Alexa
+? comandi vocali casa, radio a voce
+[tutti]
+- Di' «Alexa» e poi la richiesta.
+- Metti un timer di dieci minuti.
+- Metti la radio.
+- Ricordami le pastiglie alle otto.
+- Per fermarla di' «Alexa, stop».
+# Come richiedere il telesoccorso
+? pulsante di aiuto, anziano solo, ciondolo
+[tutti]
+- Chiedi ai servizi sociali del Comune se esiste il telesoccorso.
+- Confronta anche le offerte private.
+- Tieni il pulsante sempre addosso, anche in bagno.
+- Provalo ogni tanto avvisando prima la centrale.

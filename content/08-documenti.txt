@@ -1,0 +1,160 @@
+@ documenti | 🪪 | Documenti, SPID e uffici
+# Cos'è lo SPID e a cosa serve
+? identità digitale, entrare nei siti pubblici, spid
+[tutti]
+- Lo SPID è il tuo nome utente per entrare nei siti di INPS, Agenzia delle Entrate, sanità e comune.
+- Lo rilasciano diversi gestori, per esempio Poste.
+- Serve un documento, la tessera sanitaria, un cellulare e una email.
+- Con la carta d'identità elettronica puoi entrare negli stessi siti anche senza SPID.
+! Alcuni gestori chiedono un canone annuale. Poste chiede 6 euro dal secondo anno, ma è gratis da 75 anni in su.
+# Come fare lo SPID alle Poste
+? attivare spid, posteid
+[tutti]
+- Porta documento, tessera sanitaria, cellulare ed email.
+- Vai a un ufficio postale e chiedi di attivare PosteID SPID.
+- Segui le istruzioni per scegliere la password.
+- Scarica l'app PosteID e completa l'attivazione, anche con un familiare.
+! Allo sportello chiedi prima quanto costa.
+# Come entrare in un sito con lo SPID
+? accedi con spid, login pubblica amministrazione
+[tutti]
+- Nel sito tocca Entra con SPID.
+- Scegli il tuo gestore.
+- Scrivi nome utente e password, oppure inquadra il codice con l'app del gestore.
+- Autorizza l'accesso sul telefono.
+# Come fare la carta d'identità elettronica
+? CIE, rinnovo documento, carta di identità scaduta
+[tutti]
+- Prenota un appuntamento al Comune, anche al telefono o di persona.
+- Porta una fototessera recente, la vecchia carta e la tessera sanitaria.
+- Paga il costo chiesto dal Comune.
+- La nuova carta arriva per posta o si ritira dopo circa una settimana.
+# La mia vecchia carta d'identità di carta vale ancora?
+? carta cartacea, documento di carta, andare all'estero
+[tutti]
+- Dal 3 agosto 2026 la carta d'identità di carta non vale più per andare all'estero.
+- Per viaggiare servono la carta elettronica o il passaporto.
+- Per l'uso in Italia chiedi al tuo Comune fino a quando è ancora accettata.
+- Conviene chiedere subito quella elettronica.
+# Dove trovo i codici PIN e PUK della carta d'identità
+? codici CIE smarriti
+[tutti]
+- La prima metà è nel foglio che ti ha dato il Comune alla richiesta.
+- La seconda metà è nella lettera arrivata con la carta.
+- Se li hai persi, torna in Comune con la carta e chiedi la ristampa.
+! Non comunicarli a nessuno.
+# Come usare la carta d'identità per entrare nei siti
+? CieID, entra con CIE
+[tutti]
+- Scarica l'app CieID.
+- Tieni a portata la carta e il PIN.
+- Nel sito tocca Entra con CIE.
+- Quando richiesto, appoggia la carta dietro il telefono e scrivi il PIN.
+! La prima volta fatti aiutare da un familiare.
+# Come usare l'app IO
+? app IO, avvisi dal comune, messaggi pubblici
+[tutti]
+- Scarica l'app IO dallo store.
+- Entra con SPID o carta d'identità elettronica.
+- Scegli un codice di sblocco.
+- In Messaggi trovi avvisi e scadenze degli enti.
+# Come tenere patente e tessera sanitaria nel telefono
+? portafoglio digitale, documenti su IO, IT wallet
+[tutti]
+- Apri l'app IO e tocca Portafoglio.
+- Tocca Aggiungi documento.
+- Scegli patente o tessera sanitaria e segui le richieste.
+! Il documento vero va comunque conservato.
+# Come rinnovare la patente
+? patente scaduta, visita medica patente
+[tutti]
+- Guarda la scadenza sulla patente.
+- Prenota la visita in un'autoscuola, in un'agenzia o all'ASL.
+- Porta patente, documento, codice fiscale e fototessera, più i certificati che chiedono.
+- Il medico invia il rinnovo e la nuova patente arriva a casa per posta.
+! Con l'età il rinnovo è più frequente. Non guidare con la patente scaduta.
+# Come controllare la pensione
+? cedolino, INPS, quanto prendo, pagamento pensione
+[tutti]
+- Vai sul sito inps.it, o usa l'app INPS Mobile.
+- Entra con SPID o carta d'identità.
+- Cerca Cedolino della pensione.
+- Scegli il mese e leggi l'importo e le voci.
+! In alternativa un patronato lo stampa per te.
+# Dove trovo la Certificazione Unica della pensione
+? CU, modello per la dichiarazione dei redditi
+[tutti]
+- Entra nel sito inps.it con SPID o CIE.
+- Cerca Certificazione Unica.
+- Scegli l'anno e scaricala.
+- Oppure chiedila a un patronato o a un CAF.
+# Cos'è il patronato e cosa fa
+? aiuto gratuito pratiche, CAF, sindacato
+[tutti]
+- Il patronato aiuta con pensioni, invalidità e pratiche INPS, spesso gratis.
+- Il CAF aiuta con tasse, 730 e ISEE.
+- Telefona prima per l'appuntamento.
+- Porta documento, codice fiscale e tutte le carte sul problema.
+# Come fare l'ISEE
+? indicatore reddito, sconti bollette, agevolazioni
+[tutti]
+- Vai a un CAF con documenti e codici fiscali di tutta la famiglia.
+- Porta redditi, saldo e giacenza media dei conti di due anni prima, casa e auto.
+- Chiedi l'elenco preciso quando prenoti.
+- Ritira l'attestazione: serve per vari sconti.
+# Come presentare il 730
+? dichiarazione dei redditi, spese mediche, rimborso
+[tutti]
+- Metti da parte scontrini e fatture delle spese detraibili.
+- Vai a un CAF con la Certificazione Unica.
+- In alternativa usa il 730 precompilato sul sito dell'Agenzia delle Entrate con SPID o CIE.
+- Controlla i dati e la scadenza.
+# Come chiedere l'esenzione dal canone RAI dopo i 75 anni
+? canone televisione anziani, non pagare la RAI
+[tutti]
+- Vale da 75 anni in su con reddito entro 8.000 euro l'anno, secondo le regole in vigore nel 2026.
+- Chiedi il modulo all'Agenzia delle Entrate o a un CAF.
+- Presentalo nei termini e conserva la ricevuta.
+- Controlla la bolletta della luce dei mesi seguenti.
+# Come trovare il mio codice fiscale
+? tessera sanitaria, codice persa
+[tutti]
+- È scritto sulla tessera sanitaria.
+- Sta anche sulla carta d'identità elettronica, sul retro.
+- Se hai perso la tessera, chiedi il duplicato all'Agenzia delle Entrate o alla ASL.
+# Come rinnovare il passaporto
+? passaporto scaduto, viaggio
+[tutti]
+- Vai sul sito della Polizia di Stato, Passaporto online, oppure chiedi in Questura quale ufficio ti serve.
+- Prenota l'appuntamento.
+- Porta documento, foto, ricevute dei pagamenti e il vecchio passaporto.
+- Controlla i tempi prima di prenotare un viaggio.
+# Come pagare con pagoPA
+? avviso di pagamento, tassa rifiuti, multa
+[tutti]
+- Tieni l'avviso con il codice QR.
+- Puoi pagare dal tabaccaio, alle Poste o in banca.
+- Dall'app IO o dall'app della banca inquadra il codice.
+- Conserva la ricevuta.
+! Paga solo avvisi che ti aspettavi: se hai dubbi chiama l'ente.
+# Come richiedere un certificato senza andare in Comune
+? anagrafe, certificato di residenza, ANPR
+[tutti]
+- Vai sul sito anagrafenazionale.interno.it.
+- Entra con SPID o CIE.
+- Cerca Certificati e scegli quello che serve.
+- Scaricalo e stampalo.
+# Come delegare un familiare per le pratiche online
+? delega INPS, figlio fa per me, sanità delega
+[tutti]
+- Ogni ente ha la sua delega: INPS, Agenzia delle Entrate e sanità.
+- Vai allo sportello con il tuo documento e quello del familiare.
+- Chiedi il modulo di delega dell'identità digitale.
+- Così non devi mai prestare la tua password.
+# Dove farsi aiutare gratis con il telefono e i siti pubblici
+? punto digitale facile, sportello digitale, corso, biblioteca
+[tutti]
+- Chiedi in Comune o in biblioteca se c'è un Punto Digitale Facile.
+- Porta telefono, documento e le password che hai.
+- Fai le tue domande: l'aiuto è gratuito.
+- Chiedi anche se ci sono piccoli corsi.

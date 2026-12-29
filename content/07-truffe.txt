@@ -1,0 +1,187 @@
+@ truffe | 🛡️ | Truffe e sicurezza
+# Come riconoscere una truffa
+? imbroglio, raggiro, è vero o falso
+[tutti]
+- Ti mettono fretta: «subito», «entro oggi», «conto bloccato».
+- Ti chiedono codici, password, soldi o foto dei documenti.
+- Ti offrono guadagni o premi troppo belli.
+- Ti dicono di non parlarne con nessuno.
+- Se c'è anche uno solo di questi segnali, fermati e chiama un familiare.
+# Qualcuno dice di essere mio figlio con un numero nuovo
+? mamma ho perso il telefono, nipote chiede soldi, parente in difficoltà
+[tutti]
+- Non mandare soldi.
+- Chiama tuo figlio o nipote al vecchio numero.
+- Se non risponde, chiama un altro familiare.
+- Blocca e segnala il numero nuovo.
+! Mettete d'accordo in famiglia una parola segreta per questi casi.
+# Mi ha chiamato un finto carabiniere o avvocato
+? incidente, cauzione, maresciallo, truffa telefonica, vengono a casa a prendere oro
+[tutti]
+- Riattacca.
+- Aspetta qualche minuto o usa un altro telefono.
+- Chiama il 112 e racconta.
+- Chiama il familiare di cui parlavano.
+! Carabinieri e avvocati non chiedono mai soldi o gioielli per liberare qualcuno. Non aprire a nessuno.
+# Mi hanno scritto che il conto in banca è bloccato
+? sms banca, accesso anomalo, link banca
+[tutti]
+- Non toccare il link.
+- Non chiamare il numero scritto nel messaggio.
+- Chiama il numero stampato sulla tua carta o vai in filiale.
+- Cancella il messaggio.
+# Mi chiama l'operatore della banca e vuole i codici
+? finto impiegato, spostare i soldi su conto sicuro
+[tutti]
+- Riattacca, anche se il numero sembra quello vero.
+- Chiama tu la banca al numero sulla carta.
+- Non dire mai PIN, password o codici ricevuti per SMS.
+! Il «conto sicuro» dove spostare i soldi non esiste.
+# Un messaggio dice che c'è un pacco da sbloccare
+? corriere, spedizione in giacenza, pagare pochi euro
+[tutti]
+- Non toccare il link.
+- Se aspetti un pacco, controlla dal sito o dall'app del negozio.
+- Cancella il messaggio.
+! Chiedono pochi euro per rubare i dati della carta.
+# Mi è arrivata una multa o un rimborso per email
+? agenzia entrate falsa, INPS falsa, bollo, pagoPA finto
+[tutti]
+- Non toccare link e non aprire allegati.
+- Entra tu nel sito ufficiale scrivendo l'indirizzo, o vai allo sportello.
+- Se hai dubbi chiedi al patronato o a un familiare.
+# Uno sconosciuto alla porta dice di essere del gas o della luce
+? finto tecnico, contatore, truffa porta a porta, acqua inquinata
+[tutti]
+- Non aprire.
+- Chiedi il nome e di' che controlli.
+- Chiama la tua società al numero scritto in bolletta.
+- Se insiste, chiama il 112.
+! Nessun tecnico chiede di mettere soldi e gioielli nel frigorifero.
+# Al telefono vogliono farmi cambiare contratto di luce e gas
+? venditore, dire sì, contratto a voce
+[tutti]
+- Non dire i codici della bolletta (POD o PDR).
+- Di' che non decidi al telefono e riattacca.
+- Se hai già accettato, chiama la tua società: di solito hai 14 giorni per ripensarci.
+# Un annuncio promette guadagni con investimenti
+? criptovalute, bitcoin, trading, soldi facili, personaggio famoso
+[tutti]
+- Non lasciare il tuo numero.
+- Anche se c'è un volto famoso, il video può essere falso.
+- Non installare programmi che ti chiedono.
+- Parlane con la tua banca prima di dare un solo euro.
+# Un nuovo amico su internet mi chiede soldi
+? truffa sentimentale, innamorato a distanza, militare
+[tutti]
+- Non mandare soldi, ricariche o buoni regalo.
+- Non mandare foto private o documenti.
+- Parlane con una persona di fiducia.
+- Se hai già pagato, raccogli i messaggi e vai alla Polizia Postale.
+# Sul computer è comparso un avviso di virus con un numero
+? finto supporto tecnico, microsoft, schermo bloccato che suona
+[tutti]
+- Non chiamare quel numero.
+- Chiudi la finestra. Se non si chiude, spegni il computer tenendo premuto il tasto di accensione.
+- Riaccendi e non riaprire quella pagina.
+! Microsoft e Apple non mettono numeri da chiamare negli avvisi.
+# Mi chiedono di installare un programma per aiutarmi
+? anydesk, teamviewer, controllo del telefono
+[tutti]
+- Non installare niente e riattacca.
+- Se lo hai già fatto, spegni internet (modo aereo).
+- Chiama la banca da un altro telefono.
+- Fatti aiutare a cancellare il programma.
+# Ho toccato un link sospetto
+? cliccato per sbaglio, e adesso
+[tutti]
+- Chiudi la pagina e non scrivere niente.
+- Non scaricare quello che propone.
+- Se hai dato una password, cambiala subito.
+- Se hai dato i dati della carta, blocca la carta.
+# Ho dato i miei dati a un truffatore
+? mi hanno truffato, soldi spariti, denuncia
+[tutti]
+- Chiama subito la banca e blocca carta e conto.
+- Cambia le password, cominciando dalla posta.
+- Conserva messaggi e ricevute.
+- Fai denuncia ai Carabinieri o alla Polizia Postale.
+! Non vergognarti: capita a tantissime persone, e denunciare presto aiuta.
+# Come bloccare la carta di credito o il bancomat
+? carta persa, rubata, smarrita
+[tutti]
+- Chiama il numero di blocco scritto nel contratto o sul sito della tua banca.
+- Puoi anche farlo dall'app della banca, alla voce carte.
+- Fai denuncia se è stata rubata.
+! Tieni scritto a casa il numero di blocco, non dentro il portafoglio.
+# Cosa fare se perdo il telefono
+? smarrito, rubato, trovare il cellulare
+[tutti]
+- Chiamalo da un altro telefono.
+[iPhone]
+- Da un apparecchio di un familiare aprite Dov'è, o il sito icloud.com/find.
+[Android]
+- Da un altro apparecchio andate su google.com/android/find con il tuo account.
+[tutti]
+- Se è rubato chiama l'operatore per bloccare la SIM e fai denuncia.
+- Cambia la password della posta.
+# Come scegliere una password sicura
+? parola segreta, password forte
+[tutti]
+- Usa una frase di almeno quattro parole che ricordi solo tu.
+- Non usare date di nascita, nomi dei nipoti o 123456.
+- Usa password diverse per banca, posta e il resto.
+- Scrivile su un quaderno tenuto in casa in un posto sicuro.
+# Come mettere il blocco al telefono
+? codice, impronta, proteggere
+[iPhone]
+- Apri Impostazioni, Face ID e codice (o Touch ID e codice).
+- Tocca Abilita codice.
+- Scegli un codice e ripetilo.
+[Android]
+- Apri Impostazioni, Sicurezza o Schermata di blocco.
+- Tocca Blocco schermo e scegli PIN.
+- Scrivi il PIN e ripetilo.
+# Cosa sono i codici che arrivano per SMS
+? OTP, codice di conferma, verifica
+[tutti]
+- Sono chiavi che valgono una volta sola.
+- Scrivili solo tu, solo nell'app o nel sito che stavi usando.
+- Non leggerli mai a nessuno, nemmeno a chi dice di essere la banca.
+- Se ne arriva uno che non hai chiesto, cambia la password.
+# Come capire se un sito è vero prima di comprare
+? negozio online falso, prezzo troppo basso
+[tutti]
+- Diffida dei prezzi molto più bassi del normale.
+- Controlla l'indirizzo lettera per lettera.
+- Cerca partita IVA, indirizzo e telefono del negozio.
+- Non pagare con bonifico o ricarica a uno sconosciuto.
+# Come capire se una notizia o un video è falso
+? fake news, bufala, video fatto con intelligenza artificiale
+[tutti]
+- Chiediti chi l'ha pubblicato.
+- Cerca la stessa notizia su un telegiornale o un giornale noto.
+- Guarda la data: spesso sono notizie vecchie.
+- Non inoltrare finché non sei sicuro.
+# Una voce al telefono sembra proprio di un mio caro
+? voce clonata, intelligenza artificiale, voce falsa
+[tutti]
+- Oggi le voci si possono imitare al computer.
+- Se chiede soldi, riattacca.
+- Richiama tu al numero che conosci.
+- Usate una parola segreta di famiglia.
+# Cosa fare se sono solo e qualcuno insiste alla porta
+? paura, intruso, sconosciuto che suona
+[tutti]
+- Tieni la porta chiusa a chiave.
+- Parla dallo spioncino o dal citofono.
+- Chiama il 112 e di' che sei solo.
+- Chiama un vicino di fiducia.
+# Mi hanno rubato il portafoglio
+? borsa rubata, scippo, documenti persi, portafogli smarrito
+[tutti]
+- Blocca subito bancomat e carte chiamando la banca.
+- Fai denuncia ai Carabinieri o alla Polizia.
+- Con la denuncia chiedi i nuovi documenti in Comune e la tessera sanitaria alla ASL.
+- Se avevi le chiavi e l'indirizzo, cambia la serratura.
+! Diffida di chi chiama dicendo di aver ritrovato tutto e chiede codici o soldi.

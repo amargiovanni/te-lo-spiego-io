@@ -1,0 +1,169 @@
+@ computer | 💻 | Il computer
+# Come accendere e spegnere il computer
+? pc, portatile, arresta
+[tutti]
+- Per accendere premi una volta il tasto di accensione e aspetta.
+- Per spegnere su Windows tocca il pulsante Start in basso.
+- Tocca il simbolo di accensione, poi Arresta.
+- Sul Mac: mela in alto a sinistra, poi Spegni.
+# Come usare il mouse
+? clic, doppio clic, tasto destro
+[tutti]
+- Muovi il mouse sul tavolo: si muove la freccia.
+- Un clic col tasto sinistro sceglie.
+- Due clic veloci aprono.
+- Il tasto destro mostra altre scelte.
+- La rotellina fa scorrere la pagina.
+# Come usare il touchpad del portatile
+? senza mouse, riquadro sotto la tastiera
+[tutti]
+- Fai scorrere un dito sul riquadro per muovere la freccia.
+- Un tocco leggero vale un clic.
+- Due dita che scorrono muovono la pagina.
+- Un tocco con due dita vale il tasto destro.
+# Come ingrandire le scritte sul computer
+? caratteri piccoli pc, zoom windows
+[tutti]
+- Nelle pagine internet tieni premuto Ctrl (sul Mac Cmd) e premi il tasto più.
+- Per tutto Windows apri Impostazioni, Accessibilità, Dimensioni testo.
+- Per il Mac apri Impostazioni di Sistema, Schermi, e scegli Testo più grande.
+# Come ingrandire la freccia del mouse
+? puntatore piccolo, non vedo la freccia
+[tutti]
+- Su Windows: Impostazioni, Accessibilità, Puntatore del mouse.
+- Sul Mac: Impostazioni di Sistema, Accessibilità, Schermo, Puntatore.
+- Sposta il cursore della grandezza.
+# Come scrivere una lettera al computer
+? word, documento, videoscrittura
+[tutti]
+- Apri Word, LibreOffice Writer o Pages.
+- Scegli Documento vuoto.
+- Scrivi. Premi Invio per andare a capo.
+- Salva con Ctrl e S (sul Mac Cmd e S).
+# Come salvare un documento e ritrovarlo
+? salva con nome, dove è finito il file
+[tutti]
+- Scegli File, poi Salva con nome.
+- Scegli la cartella Documenti.
+- Dai un nome chiaro, per esempio Lettera condominio.
+- Per ritrovarlo apri Esplora file o Finder e guarda in Documenti.
+# Come trovare un file perso
+? cercare documento sul computer
+[tutti]
+- Su Windows premi il tasto con la finestrella e scrivi il nome.
+- Sul Mac premi Cmd e barra spaziatrice e scrivi il nome.
+- Guarda anche nella cartella Download.
+- Controlla il Cestino.
+# Come stampare un documento
+? stampante, mettere su carta
+[tutti]
+- Accendi la stampante e metti la carta.
+- Apri il documento.
+- Premi Ctrl e P (sul Mac Cmd e P).
+- Scegli la stampante e il numero di copie.
+- Clicca Stampa.
+# La stampante non stampa
+? inchiostro, carta inceppata, offline
+[tutti]
+- Controlla che sia accesa e collegata.
+- Guarda se c'è carta e se un foglio è incastrato.
+- Controlla l'inchiostro o il toner.
+- Spegni e riaccendi stampante e computer.
+# Come fare una scansione
+? scanner, copiare un foglio nel computer
+[tutti]
+- Metti il foglio a faccia in giù sul vetro.
+- Su Windows apri Scansione (o Windows Scan). Sul Mac usa Acquisizione immagine.
+- Clicca Scansiona.
+- Salva il file in Documenti.
+! Col telefono puoi fare lo stesso con l'app Note o Google Drive.
+# Come copiare e incollare al computer
+? ctrl c ctrl v
+[tutti]
+- Seleziona il testo trascinando col mouse.
+- Premi Ctrl e C (sul Mac Cmd e C) per copiare.
+- Clicca dove lo vuoi.
+- Premi Ctrl e V (sul Mac Cmd e V) per incollare.
+# Come annullare l'ultimo errore
+? ho cancellato tutto, tornare indietro
+[tutti]
+- Non chiudere il programma.
+- Premi Ctrl e Z (sul Mac Cmd e Z).
+- Ripeti per tornare ancora più indietro.
+# Come creare una cartella
+? mettere ordine, archivio
+[tutti]
+- Sul desktop o in Documenti clicca col tasto destro su uno spazio vuoto.
+- Scegli Nuovo, Cartella (sul Mac Nuova cartella).
+- Scrivi il nome e premi Invio.
+- Trascina dentro i file.
+# Come cancellare e recuperare un file
+? cestino computer
+[tutti]
+- Trascina il file sul Cestino.
+- Per recuperarlo apri il Cestino.
+- Clicca il file col tasto destro e scegli Ripristina (o Rimetti a posto).
+# Come usare una chiavetta USB
+? pennetta, copiare file, rimozione sicura
+[tutti]
+- Infila la chiavetta nella porta.
+- Aprila da Esplora file o Finder.
+- Copia o trascina i file.
+- Prima di toglierla clicca Espelli.
+# Come aggiornare il computer
+? windows update, aggiornamenti mac
+[tutti]
+- Tieni il computer collegato alla corrente.
+- Su Windows apri Impostazioni, Windows Update.
+- Sul Mac apri Impostazioni di Sistema, Generali, Aggiornamento Software.
+- Installa e aspetta senza spegnere.
+# Il computer è bloccato
+? non risponde, congelato, clessidra
+[tutti]
+- Aspetta un paio di minuti.
+- Su Windows premi Ctrl, Alt e Canc e apri Gestione attività per chiudere il programma.
+- Sul Mac premi Cmd, Option ed Esc e scegli il programma.
+- Come ultima cosa tieni premuto il tasto di accensione.
+# Il computer è lento
+? rallentato, ci mette tanto
+[tutti]
+- Riavvialo.
+- Chiudi i programmi che non usi.
+- Controlla che il disco non sia quasi pieno.
+- Fai gli aggiornamenti.
+- Diffida dei programmi che promettono di velocizzarlo.
+# Come proteggere il computer dai virus
+? antivirus, sicurezza pc
+[tutti]
+- Tieni acceso Sicurezza di Windows, già compreso.
+- Fai sempre gli aggiornamenti.
+- Non aprire allegati inattesi.
+- Scarica programmi solo dai siti ufficiali.
+# Come chiudere una finestra o ridurla
+? la finestra è sparita, crocetta, ingrandire
+[tutti]
+- In alto a destra (sul Mac a sinistra) ci sono tre pulsanti.
+- La X o il rosso chiude.
+- Il trattino o il giallo la nasconde nella barra in basso.
+- Il quadrato o il verde la ingrandisce.
+# Come fare una videochiamata dal computer
+? zoom, meet, teams, riunione, link
+[tutti]
+- Clicca il link che ti hanno mandato, se sai chi è.
+- Scrivi il tuo nome.
+- Consenti l'uso di microfono e telecamera.
+- Clicca Partecipa.
+- Per uscire clicca il pulsante rosso.
+# Il microfono non funziona in videochiamata
+? non mi sentono, muto in riunione
+[tutti]
+- Cerca il disegno del microfono in basso.
+- Se è barrato, cliccalo.
+- Controlla il volume del computer.
+- Esci e rientra nella riunione.
+# Come ascoltare un CD o vedere un DVD
+? lettore dischi
+[tutti]
+- Controlla se il computer ha il lettore: molti non lo hanno più.
+- Inserisci il disco.
+- Aprilo con VLC, un programma gratuito dal sito videolan.org.

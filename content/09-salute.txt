@@ -1,0 +1,121 @@
+@ salute | ❤️ | Salute e farmacia
+# Come ritirare le medicine con la ricetta elettronica
+? ricetta del medico, promemoria, farmacia, NRE
+[tutti]
+- Il medico ti manda il codice della ricetta, spesso un numero che comincia per le cifre della tua Regione, o un codice a barre.
+- Vai in farmacia con la tessera sanitaria.
+- Mostra il codice sul telefono o stampato.
+- Controlla le medicine prima di uscire.
+# Come chiedere una ricetta al medico senza andarci
+? medico di famiglia, rinnovo ricetta
+[tutti]
+- Chiedi al tuo medico come preferisce: telefono, email o messaggio.
+- Scrivi nome, cognome, farmaco, dose e quante scatole.
+- Aspetta la risposta con il codice.
+- Muoviti qualche giorno prima di finire le pastiglie.
+# Come prenotare una visita con il CUP
+? prenotazione esami, ospedale, visita specialistica
+[tutti]
+- Tieni pronta l'impegnativa del medico e la tessera sanitaria.
+- Chiama il CUP della tua Regione, oppure vai in farmacia o allo sportello.
+- Scegli giorno e luogo.
+- Scrivi tutto sul calendario.
+! Sull'impegnativa c'è la priorità: se i tempi sono troppo lunghi chiedilo al CUP o al medico.
+# Come disdire una visita prenotata
+? cancellare appuntamento ospedale
+[tutti]
+- Cerca il foglio di prenotazione.
+- Chiama il CUP o vai allo sportello.
+- Fallo con qualche giorno di anticipo, altrimenti può esserci una sanzione.
+- Fatti dire il codice della disdetta.
+# Come vedere i referti online
+? esiti analisi, fascicolo sanitario elettronico
+[tutti]
+- Cerca su internet Fascicolo Sanitario Elettronico e il nome della tua Regione.
+- Entra con SPID o carta d'identità.
+- Apri Documenti o Referti.
+- Scarica quello che serve e mostralo al medico.
+# Come pagare il ticket
+? pagare la visita, esami
+[tutti]
+- Puoi pagare allo sportello, in farmacia, dal tabaccaio o online con pagoPA.
+- Porta il foglio di prenotazione.
+- Conserva la ricevuta: serve per il 730.
+# Come chiamare la guardia medica
+? medico di notte, sabato, domenica, 116117
+[tutti]
+- In molte Regioni chiama il 116117.
+- Se non risponde, cerca il numero della Continuità Assistenziale della tua ASL.
+- Spiega i sintomi con calma.
+- Se c'è pericolo, chiama il 112.
+! Per dolore al petto, difficoltà a respirare, bocca storta o braccio debole chiama subito il 112.
+# Come trovare la farmacia di turno
+? farmacia aperta di notte, domenica
+[tutti]
+- Guarda il cartello sulla porta di qualsiasi farmacia.
+- Oppure cerca su internet farmacia di turno e il nome del paese.
+- Telefona prima di uscire.
+# Come ordinare i farmaci in farmacia per telefono o WhatsApp
+? prenotare medicine
+[tutti]
+- Chiedi alla tua farmacia il numero per le prenotazioni.
+- Manda il nome del farmaco o il codice della ricetta.
+- Aspetta la conferma.
+- Ritira con la tessera sanitaria.
+# Come scegliere o cambiare medico di famiglia
+? nuovo medico, pensione del dottore
+[tutti]
+- Vai all'ufficio anagrafe sanitaria della ASL, o in alcune Regioni fallo online.
+- Porta documento e tessera sanitaria.
+- Chiedi l'elenco dei medici con posti liberi.
+- Scegli e conserva il foglio.
+# Come chiedere l'esenzione dal ticket
+? esenzione per età, reddito, patologia
+[tutti]
+- Chiedi alla ASL o al medico quali esenzioni ti spettano.
+- Porta documento, tessera sanitaria e certificati.
+- L'esenzione per patologia richiede il certificato dello specialista.
+- Controlla la scadenza.
+# Come rinnovare la tessera sanitaria scaduta
+? tessera non arrivata, duplicato
+[tutti]
+- Di solito la nuova arriva per posta prima della scadenza.
+- Se non arriva, vai alla ASL con il documento.
+- Puoi chiedere il duplicato anche sul sito dell'Agenzia delle Entrate.
+# Come prenotare il vaccino antinfluenzale
+? vaccinazione anziani, autunno
+[tutti]
+- In autunno chiedi al medico di famiglia o in farmacia.
+- Molte Regioni lo danno gratis da 60 o 65 anni.
+- Fissa giorno e ora.
+# Come portare una lista delle medicine dal medico
+? elenco terapia, pastiglie che prendo
+[tutti]
+- Scrivi su un foglio ogni farmaco, la dose e l'ora.
+- Aggiungi le allergie.
+- Tienine una copia nel portafoglio.
+- Aggiornala quando cambia qualcosa.
+# Come richiedere la copia della cartella clinica
+? ricovero, documenti ospedale
+[tutti]
+- Vai all'ufficio cartelle cliniche dell'ospedale o guarda sul suo sito.
+- Compila la richiesta e porta il documento.
+- Paga il costo richiesto.
+- Ritirala o fattela spedire.
+# Come chiedere l'invalidità civile
+? accompagnamento, legge 104
+[tutti]
+- Chiedi al medico il certificato introduttivo.
+- Vai da un patronato per sapere come presentare la domanda nella tua provincia.
+- Conserva tutti i referti.
+- Aspetta la convocazione alla visita.
+# Come contare i passi con il telefono
+? camminare, contapassi, movimento
+[iPhone]
+- Apri l'app Salute.
+- Cerca Passi.
+- Porta il telefono con te quando cammini.
+[Android]
+- Apri Samsung Health o Google Fit.
+- Guarda il numero dei passi.
+- Porta il telefono con te quando cammini.
