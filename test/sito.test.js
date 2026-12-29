@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/worker.js';
+import { disegno } from '../src/disegni.js';
 import { prepara } from '../src/cerca.js';
 import { CATEGORIE, GUIDE } from '../src/generated.js';
 
@@ -68,6 +69,12 @@ test('la ricerca capisce le domande comuni', () => {
     return primi.some(s => s.includes(atteso)) ? [] : [`${q} -> ${primi.join(', ') || 'niente'}`];
   });
   assert.deepEqual(sbagliate, []);
+});
+
+test('i passi sullo schermo hanno un disegno', () => {
+  const svg = GUIDE.flatMap(g => g.blocchi.flatMap(b => b.passi.map(p => disegno(p, { cat: g.cat, imposto: g.disegni[p] })))).filter(Boolean);
+  assert.ok(svg.length > 500, String(svg.length));
+  for (const s of svg) assert.ok(!/undefined|NaN|\{/.test(s), s);
 });
 
 test('parole senza senso non trovano niente', () => assert.deepEqual(cerca('xqzpt wvvk'), []));

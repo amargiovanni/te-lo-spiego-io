@@ -39,7 +39,7 @@
 ? non sento squillare, suono basso, sentire il telefono, suoneria
 [tutti]
 - Sul lato del telefono ci sono i tasti del volume.
-- Premi più volte il tasto in alto mentre il telefono non sta suonando musica.
+- Premi più volte il tasto in alto mentre il telefono non sta suonando musica. {tasto:su}
 [iPhone]
 - Se non cambia: apri Impostazioni, tocca Suoni e feedback aptico.
 - Trascina il cursore Suoneria e avvisi tutto a destra.

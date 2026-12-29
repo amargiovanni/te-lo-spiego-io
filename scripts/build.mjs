@@ -16,7 +16,18 @@ for (const g of guide) {
 }
 
 const font = peso => read(`node_modules/@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-${peso}-normal.woff2`, 'base64');
+// Screenshot veri: schermate/<slug>--<iphone|android|tutti>-<numero>.(png|jpg|webp) prendono il posto del disegno.
+const schermate = {};
+for (const f of readdirSync(root + 'schermate')) {
+  const m = f.match(/^(.+)--(iphone|android|tutti)-(\d+)\.(png|jpg|webp)$/);
+  if (!m) continue;
+  const g = guide.find(x => x.slug === m[1]);
+  if (!g?.blocchi.filter(b => b.per === m[2]).flatMap(b => b.passi)[m[3] - 1]) throw new Error('Screenshot senza un passo: ' + f);
+  schermate[f] = read('schermate/' + f, 'base64');
+}
+
 const out = {
+  SCHERMATE: schermate,
   CATEGORIE: categorie.map(({ id, emoji, nome }) => ({ id, emoji, nome })),
   GUIDE: guide,
   CSS: read('src/web/stile.css'),

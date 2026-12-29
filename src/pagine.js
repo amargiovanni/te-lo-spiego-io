@@ -1,4 +1,5 @@
-import { CATEGORIE, GUIDE } from './generated.js';
+import { CATEGORIE, GUIDE, SCHERMATE } from './generated.js';
+import { disegno } from './disegni.js';
 
 export const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
@@ -88,12 +89,22 @@ export function guida(slug) {
   const due = g.blocchi.some(b => b.per !== 'tutti');
   // I passi comuni continuano la numerazione del tipo di telefono scelto.
   const n = { iphone: 0, android: 0, tutti: 0 };
+  const visto = { iphone: 0, android: 0, tutti: 0 };
+  let disegni = false;
+  const figura = (b, p) => {
+    const n = ++visto[b.per];
+    const foto = ['png', 'jpg', 'webp'].map(e => `${g.slug}--${b.per}-${n}.${e}`).find(f => SCHERMATE[f]);
+    if (foto) return `<img class="disegno" src="/schermate/${foto}" alt="" loading="lazy">`;
+    const d = disegno(p, { cat: g.cat, imposto: g.disegni[p] });
+    disegni ||= !!d;
+    return d;
+  };
   const blocchi = g.blocchi.map(b => {
     const chiavi = b.per === 'tutti' ? ['iphone', 'android', 'tutti'] : [b.per];
     const da = n[b.per] + 1;
     for (const k of chiavi) n[k] += b.passi.length;
     return `${b.per === 'tutti' ? '' : `<h2 class="per" data-per="${b.per}">Se hai ${b.per === 'iphone' ? 'un iPhone' : 'un telefono Android'}</h2>`}
-<ol class="passi" start="${da}" style="counter-reset: passo ${da - 1}" data-per="${b.per}">${b.passi.map(p => `<li>${esc(p)}</li>`).join('')}</ol>`;
+<ol class="passi" start="${da}" style="counter-reset: passo ${da - 1}" data-per="${b.per}">${b.passi.map(p => `<li><span class="passo">${esc(p)}</span>${figura(b, p)}</li>`).join('')}</ol>`;
   }).join('');
   const simili = GUIDE.filter(x => x.cat === g.cat && x !== g);
   const i = GUIDE.filter(x => x.cat === g.cat).indexOf(g);
@@ -105,6 +116,7 @@ ${due ? `<div class="scelta" hidden role="group" aria-label="Che telefono hai?">
 ${Object.entries(NOMI).map(([k, v]) => `<button type="button" data-tel="${k}" aria-pressed="false">${v}</button>`).join('')}
 </div>` : ''}
 ${blocchi}
+${disegni ? '<p class="avviso">I disegni sono esempi: sul tuo schermo colori e posizioni possono essere diversi.</p>' : ''}
 ${g.note.map(t => `<p class="nota"><strong>Attenzione.</strong> ${esc(t)}</p>`).join('')}
 <p class="azioni" hidden><button type="button" data-leggi>🔊 Leggimi i passi</button> <button type="button" data-stampa>🖨️ Stampa</button></p>
 </article>

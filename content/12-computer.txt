@@ -36,14 +36,14 @@
 # Come scrivere una lettera al computer
 ? word, documento, videoscrittura
 [tutti]
-- Apri Word, LibreOffice Writer o Pages.
+- Apri Word, LibreOffice Writer o Pages. {app:Word}
 - Scegli Documento vuoto.
-- Scrivi. Premi Invio per andare a capo.
+- Scrivi. Premi Invio per andare a capo. {tastiera:Invio}
 - Salva con Ctrl e S (sul Mac Cmd e S).
 # Come salvare un documento e ritrovarlo
 ? salva con nome, dove è finito il file
 [tutti]
-- Scegli File, poi Salva con nome.
+- Scegli File, poi Salva con nome. {percorso:File > Salva con nome}
 - Scegli la cartella Documenti.
 - Dai un nome chiaro, per esempio Lettera condominio.
 - Per ritrovarlo apri Esplora file o Finder e guarda in Documenti.
@@ -51,7 +51,7 @@
 ? cercare documento sul computer
 [tutti]
 - Su Windows premi il tasto con la finestrella e scrivi il nome.
-- Sul Mac premi Cmd e barra spaziatrice e scrivi il nome.
+- Sul Mac premi Cmd e barra spaziatrice e scrivi il nome. {tastiera:Cmd+Spazio}
 - Guarda anche nella cartella Download.
 - Controlla il Cestino.
 # Come stampare un documento
@@ -95,7 +95,7 @@
 [tutti]
 - Sul desktop o in Documenti clicca col tasto destro su uno spazio vuoto.
 - Scegli Nuovo, Cartella (sul Mac Nuova cartella).
-- Scrivi il nome e premi Invio.
+- Scrivi il nome e premi Invio. {tastiera:Invio}
 - Trascina dentro i file.
 # Come cancellare e recuperare un file
 ? cestino computer
@@ -122,7 +122,7 @@
 [tutti]
 - Aspetta un paio di minuti.
 - Su Windows premi Ctrl, Alt e Canc e apri Gestione attività per chiudere il programma.
-- Sul Mac premi Cmd, Option ed Esc e scegli il programma.
+- Sul Mac premi Cmd, Option ed Esc e scegli il programma. {tastiera:Cmd+Option+Esc}
 - Come ultima cosa tieni premuto il tasto di accensione.
 # Il computer è lento
 ? rallentato, ci mette tanto

@@ -15,7 +15,7 @@ export function parseCategoria(testo, file = '') {
       Object.assign(cat, { id, emoji, nome });
     } else if (riga.startsWith('# ')) {
       const titolo = riga.slice(2).trim();
-      g = { slug: slugify(titolo), titolo, parole: '', blocchi: [], note: [] };
+      g = { slug: slugify(titolo), titolo, parole: '', blocchi: [], note: [], disegni: {} };
       blocco = null;
       cat.guide.push(g);
     } else if (!g) errore('riga fuori da una guida');
@@ -24,7 +24,9 @@ export function parseCategoria(testo, file = '') {
     else if (SEZIONI[riga]) g.blocchi.push(blocco = { per: SEZIONI[riga], passi: [] });
     else if (riga.startsWith('- ')) {
       if (!blocco) g.blocchi.push(blocco = { per: 'tutti', passi: [] });
-      blocco.passi.push(riga.slice(2));
+      const [, passo, imposto] = riga.slice(2).match(/^(.*?)(?: \{([^}]*)\})?$/);
+      if (imposto) g.disegni[passo] = imposto;
+      blocco.passi.push(passo);
     } else errore('riga non riconosciuta');
   });
   return cat;

@@ -101,7 +101,7 @@
 [tutti]
 - Apri la foto e tocca Modifica.
 - Tocca Markup, Disegno o il pennarello.
-- Scrivi o disegna col dito.
+- Scrivi o disegna col dito. {niente}
 - Salva.
 # Come segnare le foto preferite
 ? cuore, foto più belle, raccolta

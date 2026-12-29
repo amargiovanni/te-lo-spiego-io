@@ -36,7 +36,7 @@
 # Come far leggere il telefono ad alta voce
 ? sintesi vocale, non vedo bene, leggimi
 [iPhone]
-- Apri Impostazioni, Accessibilità, Leggi e parla (o Contenuto letto ad alta voce).
+- Apri Impostazioni, Accessibilità, Leggi e parla (o Contenuto letto ad alta voce). {percorso:Impostazioni > Accessibilità > Leggi e parla}
 - Accendi Pronuncia schermata.
 - Scorri due dita dall'alto verso il basso per far leggere.
 [Android]

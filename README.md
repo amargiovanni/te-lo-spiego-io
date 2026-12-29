@@ -23,6 +23,14 @@ Le guide stanno in `content/`, un file per argomento:
 ! avvertenza
 ```
 
+## Disegni e screenshot
+
+Ogni passo che parla di qualcosa sullo schermo, di un tasto o di un gesto ha un disegno, fatto da `src/disegni.js` leggendo il testo.
+Se sbaglia, in fondo al passo si impone: `- Premi il tasto. {tasto:su}`, oppure `{niente}`.
+
+Uno screenshot vero messo in `schermate/` prende il posto del disegno: `titolo-della-guida--iphone-2.png` è il secondo passo della parte iPhone (`android`, `tutti` allo stesso modo).
+Elenco di quelli più utili: `docs/screenshot-utili.md`.
+
 Poi `npm test` e `npm run deploy`.
 
 ## Da ricontrollare ogni tanto

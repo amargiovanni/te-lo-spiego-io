@@ -41,7 +41,7 @@ if (tasto) {
   else tasto.onclick = () => {
     if (voce.speaking) return ferma();
     const righe = [$('article h1').textContent,
-      ...$$('article ol:not([hidden]) li').map(li => li.textContent),
+      ...$$('article ol:not([hidden]) .passo').map(li => li.textContent),
       ...$$('article .nota').map(n => n.textContent)];
     righe.forEach((t, i) => {
       const u = new SpeechSynthesisUtterance(t);

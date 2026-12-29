@@ -34,6 +34,10 @@ ul.elenco, ul.argomenti { list-style: none; padding: 0; display: grid; gap: .75r
 ol.passi { list-style: none; padding: 0; margin: .75rem 0; }
 .passi li { counter-increment: passo; position: relative; padding: 1rem 1rem 1rem 4.25rem; margin-bottom: .75rem; background: #fff; border: 2px solid var(--bordo); border-radius: .85rem; font-size: 1.35rem; min-height: 4.5rem; }
 .passi li::before { content: counter(passo); position: absolute; left: .85rem; top: .9rem; width: 2.5rem; height: 2.5rem; display: grid; place-items: center; border-radius: 50%; background: var(--blu); color: #fff; font-weight: 700; }
+.disegno { display: block; width: 100%; max-width: 16.25rem; height: auto; margin: .9rem auto 0; }
+svg.disegno { font-family: Atkinson, system-ui, sans-serif; }
+@media (max-width: 34rem) { .passi li > .disegno { margin-left: -3.25rem; width: calc(100% + 3.25rem); max-width: none; max-height: 15rem; } }
+.avviso { font-size: 1rem; color: #333; }
 .nota { border: 3px solid #8a4b00; background: #fff2d6; border-radius: .85rem; padding: 1rem; }
 .azioni { display: flex; flex-wrap: wrap; gap: .75rem; }
 footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 2px solid #ccc; font-size: 1rem; color: #333; }
@@ -41,4 +45,5 @@ footer { margin-top: 3rem; padding-bottom: 2rem; border-top: 2px solid #ccc; fon
   header, footer, .azioni, .scelta, article ~ * { display: none !important; }
   body { background: #fff; font-size: 14pt; }
   .passi li { break-inside: avoid; }
+  .disegno { max-width: 6cm; }
 }
