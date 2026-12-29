@@ -6,6 +6,7 @@
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test test/*.test.js",
     "anteprime": "node scripts/build.mjs && node scripts/anteprime.mjs && node scripts/build.mjs",
+    "readme": "node scripts/build.mjs && node scripts/readme-img.mjs",
     "dev": "wrangler dev",
     "deploy": "npm test && wrangler deploy"
   },
