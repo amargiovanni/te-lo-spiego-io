@@ -1,4 +1,4 @@
-import { CATEGORIE, GUIDE, SCHERMATE } from './generated.js';
+import { ANTEPRIME, CATEGORIE, GUIDE, SCHERMATE } from './generated.js';
 import { disegno } from './disegni.js';
 
 export const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -16,7 +16,24 @@ const catDi = id => CATEGORIE.find(c => c.id === id);
 export const link = g => `<li><a class="voce" href="/g/${g.slug}"><span aria-hidden="true">${catDi(g.cat).emoji}</span><span>${esc(g.titolo)}</span></a></li>`;
 const elenco = lista => `<ul class="elenco">${lista.map(link).join('')}</ul>`;
 
-function pagina(titolo, corpo, { descr = 'Guide semplici, un passo alla volta, per telefono, computer, televisione e tanto altro.', casa = false } = {}) {
+export const SITO = 'https://telospiegoio.margio.uk';
+
+// I metatag che chat e social leggono per l'anteprima del link.
+function condivisione({ percorso, nome, titolo, descr, alt, tipo }) {
+  const a = ANTEPRIME[nome] ?? ANTEPRIME.home;
+  const img = `${SITO}/anteprima/${ANTEPRIME[nome] ? nome : 'home'}.png?v=${a?.v}`;
+  const meta = { 'og:type': tipo, 'og:site_name': 'Te lo spiego io', 'og:locale': 'it_IT', 'og:url': SITO + percorso, 'og:title': titolo, 'og:description': descr,
+    'og:image': img, 'og:image:type': 'image/png', 'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': alt };
+  return `<link rel="canonical" href="${SITO}${percorso}">
+${Object.entries(meta).map(([k, v]) => `<meta property="${k}" content="${esc(v)}">`).join('\n')}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(titolo)}">
+<meta name="twitter:description" content="${esc(descr)}">
+<meta name="twitter:image" content="${img}">
+<meta name="twitter:image:alt" content="${esc(alt)}">`;
+}
+
+function pagina(titolo, corpo, { descr = 'Guide semplici, un passo alla volta, per telefono, computer, televisione e tanto altro.', casa = false, social } = {}) {
   return `<!doctype html>
 <html lang="it">
 <head>
@@ -24,6 +41,7 @@ function pagina(titolo, corpo, { descr = 'Guide semplici, un passo alla volta, p
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(titolo)}</title>
 <meta name="description" content="${esc(descr)}">
+${social ? condivisione({ tipo: 'website', titolo, descr, alt: titolo, ...social }) : '<meta name="robots" content="noindex">'}
 <meta name="theme-color" content="#0b3d91">
 <link rel="stylesheet" href="/stile.css">
 <link rel="icon" href="/icona.png">
@@ -66,7 +84,8 @@ ${modulo()}
 ${elenco(FREQUENTI.map(s => perSlug.get(s)))}
 <h2>Oppure scegli un argomento</h2>
 <ul class="argomenti">${CATEGORIE.map(c => `<li><a href="/argomento/${c.id}"><span aria-hidden="true">${c.emoji}</span>${esc(c.nome)}</a></li>`).join('')}</ul>
-</div>`, { casa: true });
+</div>`, { casa: true, social: { percorso: '/', nome: 'home', titolo: 'Te lo spiego io', alt: 'Te lo spiego io: guide semplici, un passo alla volta',
+  descr: `${GUIDE.length} guide semplici su telefono, WhatsApp, truffe, salute e TV. Scrivi cosa ti serve e leggi i passi, con i disegni.` } });
 
 export const risultati = (q, lista) => pagina(`${q || 'Cerca'} · Te lo spiego io`, `
 <h1>Cerca</h1>
@@ -78,7 +97,9 @@ ${lista.length ? `<h2>Ecco cosa ho trovato</h2>${elenco(lista)}`
 
 export function argomento(id) {
   const c = catDi(id);
-  return c && pagina(`${c.nome} · Te lo spiego io`, `<h1><span aria-hidden="true">${c.emoji}</span> ${esc(c.nome)}</h1>${elenco(GUIDE.filter(g => g.cat === id))}`);
+  return c && pagina(`${c.nome} · Te lo spiego io`, `<h1><span aria-hidden="true">${c.emoji}</span> ${esc(c.nome)}</h1>${elenco(GUIDE.filter(g => g.cat === id))}`, {
+    descr: `${c.nome}: ${GUIDE.filter(g => g.cat === id).length} guide semplici, un passo alla volta.`,
+    social: { percorso: `/argomento/${id}`, nome: `argomento-${id}`, titolo: c.nome, alt: `${c.nome}: guide di Te lo spiego io` } });
 }
 
 const NOMI = { iphone: 'iPhone', android: 'Android' };
@@ -122,7 +143,8 @@ ${g.note.map(t => `<p class="nota"><strong>Attenzione.</strong> ${esc(t)}</p>`).
 </article>
 <h2>Altre cose utili</h2>
 ${elenco([...simili.slice(i), ...simili.slice(0, i)].slice(0, 5))}
-<p><a class="grande" href="/">Cerca un'altra cosa</a></p>`, { descr: `${g.titolo}: istruzioni semplici, un passo alla volta.` });
+<p><a class="grande" href="/">Cerca un'altra cosa</a></p>`, { descr: `Te lo spiego io, un passo alla volta: ${g.blocchi[0].passi.slice(0, 2).join(' ')}`,
+    social: { percorso: `/g/${g.slug}`, nome: g.slug, titolo: g.titolo, alt: `${g.titolo}: la guida di Te lo spiego io`, tipo: 'article' } });
 }
 
 export const nonTrovata = () => pagina('Pagina non trovata · Te lo spiego io', `<h1>Questa pagina non c'è</h1><p><a class="grande" href="/">Torna all'inizio</a></p>`);

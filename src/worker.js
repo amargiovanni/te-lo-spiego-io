@@ -1,4 +1,4 @@
-import { APP_JS, CERCA_JS, CSS, FONT, GUIDE, CATEGORIE, ICONA_PNG, SCHERMATE } from './generated.js';
+import { APP_JS, CERCA_JS, CSS, FONT, GUIDE, CATEGORIE, ICONA_PNG, SCHERMATE, ANTEPRIME } from './generated.js';
 import { prepara } from './cerca.js';
 import { argomento, guida, home, nonTrovata, risultati } from './pagine.js';
 
@@ -41,6 +41,8 @@ export default {
     if ((m = p.match(/^\/font-(400|700)\.woff2$/))) return risposta(bytes(FONT[m[1]]), 'font/woff2', 200, 'public, max-age=31536000, immutable');
     if ((m = p.match(/^\/schermate\/([a-z0-9-]+\.(png|jpg|webp))$/)) && SCHERMATE[m[1]])
       return risposta(bytes(SCHERMATE[m[1]]), 'image/' + (m[2] === 'jpg' ? 'jpeg' : m[2]), 200, 'public, max-age=86400');
+    if ((m = p.match(/^\/anteprima\/([a-z0-9-]+)\.png$/)) && ANTEPRIME[m[1]])
+      return risposta(bytes(ANTEPRIME[m[1]].png), 'image/png', 200, 'public, max-age=86400');
     if (p === '/icona.png') return risposta(bytes(ICONA_PNG), 'image/png', 200, 'public, max-age=86400');
     if (p === '/manifest.webmanifest') return risposta(JSON.stringify({ name: 'Te lo spiego io', short_name: 'Te lo spiego', lang: 'it', start_url: '/', display: 'browser',
       background_color: '#fffdf7', theme_color: '#0b3d91', icons: [{ src: '/icona.png', sizes: '512x512', type: 'image/png' }] }), 'application/manifest+json');
