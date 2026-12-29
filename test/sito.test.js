@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/worker.js';
 import { disegno } from '../src/disegni.js';
+import { readFileSync } from 'node:fs';
+import { impronta, lavori } from '../scripts/schede.mjs';
 import { prepara } from '../src/cerca.js';
 import { CATEGORIE, GUIDE } from '../src/generated.js';
 
@@ -75,6 +77,23 @@ test('i passi sullo schermo hanno un disegno', () => {
   const svg = GUIDE.flatMap(g => g.blocchi.flatMap(b => b.passi.map(p => disegno(p, { cat: g.cat, imposto: g.disegni[p] })))).filter(Boolean);
   assert.ok(svg.length > 500, String(svg.length));
   for (const s of svg) assert.ok(!/undefined|NaN|\{/.test(s), s);
+});
+
+test('ogni pagina da condividere ha i metatag e la sua anteprima', async () => {
+  for (const [percorso, nome] of [['/', 'home'], ...CATEGORIE.map(c => ['/argomento/' + c.id, 'argomento-' + c.id]), ...GUIDE.map(g => ['/g/' + g.slug, g.slug])]) {
+    const h = await (await get(percorso)).text();
+    const img = h.match(/property="og:image" content="https:\/\/telospiegoio\.margio\.uk(\/anteprima\/([a-z0-9-]+)\.png\?v=[0-9a-f]{10})"/);
+    assert.equal(img?.[2], nome, percorso + ': manca l\'anteprima, lancia npm run anteprime');
+    const r = await get(img[1]);
+    assert.equal(r.status, 200, img[1]);
+    assert.ok((await r.arrayBuffer()).byteLength < 300_000, img[1]);
+  }
+});
+
+test('le anteprime sono aggiornate', () => {
+  const indice = JSON.parse(readFileSync(new URL('../anteprime/indice.json', import.meta.url), 'utf8'));
+  const vecchie = lavori.filter(([nome, html]) => indice[nome] !== impronta(html)).map(([nome]) => nome);
+  assert.deepEqual(vecchie, [], 'lancia: npm run anteprime');
 });
 
 test('parole senza senso non trovano niente', () => assert.deepEqual(cerca('xqzpt wvvk'), []));

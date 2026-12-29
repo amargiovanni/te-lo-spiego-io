@@ -1,5 +1,5 @@
 // Trasforma content/*.txt e i file di src/web in src/generated.js.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { parseCategoria } from './parse.mjs';
 
@@ -26,7 +26,12 @@ for (const f of readdirSync(root + 'schermate')) {
   schermate[f] = read('schermate/' + f, 'base64');
 }
 
+// Le anteprime per chat e social le disegna scripts/anteprime.mjs.
+const indice = existsSync(root + 'anteprime/indice.json') ? JSON.parse(read('anteprime/indice.json')) : {};
+const anteprime = Object.fromEntries(Object.entries(indice).map(([nome, v]) => [nome, { v, png: read(`anteprime/${nome}.png`, 'base64') }]));
+
 const out = {
+  ANTEPRIME: anteprime,
   SCHERMATE: schermate,
   CATEGORIE: categorie.map(({ id, emoji, nome }) => ({ id, emoji, nome })),
   GUIDE: guide,

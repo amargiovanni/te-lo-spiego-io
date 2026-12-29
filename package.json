@@ -5,11 +5,14 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "npm run build && node --test test/*.test.js",
+    "anteprime": "node scripts/build.mjs && node scripts/anteprime.mjs && node scripts/build.mjs",
     "dev": "wrangler dev",
     "deploy": "npm test && wrangler deploy"
   },
   "devDependencies": {
     "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "playwright": "^1.63.0",
+    "sharp": "^0.35.6",
     "wrangler": "^4.177.0"
   }
 }
